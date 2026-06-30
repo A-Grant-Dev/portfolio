@@ -1,0 +1,30 @@
+<!-- Button Component -->
+<!-- Usage: {% include 'partials/button.html' with text="Click Me" url="#" variant="primary" %} -->
+{% if variant == "primary" %}
+    <a href="{{ url }}" class="inline-flex items-center px-6 py-3 bg-gradient-to-r from-primary-600 to-accent-600 text-white font-semibold rounded-lg hover:shadow-lg hover:scale-105 transition-all duration-200">
+        {{ text }}
+        {% if icon_right %}
+        <svg class="w-5 h-5 ml-2" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"></path>
+        </svg>
+        {% endif %}
+    </a>
+{% elif variant == "secondary" %}
+    <a href="{{ url }}" class="inline-flex items-center px-6 py-3 bg-white dark:bg-slate-800 text-slate-900 dark:text-slate-100 font-semibold rounded-lg border-2 border-slate-300 dark:border-slate-600 hover:border-primary-600 dark:hover:border-primary-400 hover:scale-105 transition-all duration-200">
+        {{ text }}
+        {% if icon_right %}
+        <svg class="w-5 h-5 ml-2" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"></path>
+        </svg>
+        {% endif %}
+    </a>
+{% else %}
+    <a href="{{ url }}" class="inline-flex items-center px-6 py-3 text-slate-600 dark:text-slate-400 font-semibold hover:text-primary-600 dark:hover:text-primary-400 transition-colors">
+        {{ text }}
+        {% if icon_right %}
+        <svg class="w-5 h-5 ml-2" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"></path>
+        </svg>
+        {% endif %}
+    </a>
+{% endif %}
