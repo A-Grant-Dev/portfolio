@@ -40,28 +40,3 @@
     </p>
 </div>
 {% endblock %}
-````
-
-Now let's update the base template to include some basic styling:
-
-templates/base.html
-````html
-<<<<<<< SEARCH
-<!DOCTYPE html>
-<html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>{% block title %}Django Portfolio{% endblock %}</title>
-    
-    {% block meta %}{% endblock %}
-    
-    <!-- Tailwind CSS will be added in Phase 2 -->
-    {% block styles %}{% endblock %}
-</head>
-<body>
-    {% block content %}{% endblock %}
-    
-    {% block scripts %}{% endblock %}
-</body>
-</html>
