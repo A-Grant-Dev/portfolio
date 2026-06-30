@@ -28,7 +28,7 @@ INSTALLED_APPS = [
     
     # Third party
     'django_htmx',
-    'django_markdownify',
+    'djangomarkdownify',
     
     # Local apps
     'portfolio',
