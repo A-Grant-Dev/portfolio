@@ -1,0 +1,24 @@
+# Python compilation items
+**/__pycache__/
+*.py[cod]
+*$py.class
+
+# Environments
+.env
+.venv/
+venv/
+ENV/
+env/
+
+# Django-specific database and files
+db.sqlite3
+db.sqlite3-journal
+local_settings.py
+staticfiles/
+media/
+*.log
+
+# Aider cache artifacts
+.aider*
+.aiderignore
+CONVENTIONS.md
