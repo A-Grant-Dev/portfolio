@@ -1,0 +1,188 @@
+{% extends 'base.html' %}
+{% load static %}
+
+{% block title %}Contact — Dax Salvator{% endblock %}
+{% block meta_description %}Get in touch — start a project, ask a question, or say hello.{% endblock %}
+{% block og_title %}Contact — Dax Salvator{% endblock %}
+{% block og_description %}Reach out for project inquiries, collaborations, or general questions.{% endblock %}
+{% block twitter_title %}Contact — Dax Salvator{% endblock %}
+{% block twitter_description %}Reach out for project inquiries, collaborations, or general questions.{% endblock %}
+
+{% block content %}
+
+<!-- Contact Hero -->
+<section class="relative pt-32 pb-20 overflow-hidden">
+  <div class="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+    <span class="inline-flex items-center px-3 py-1 text-xs font-semibold rounded-full bg-primary/10 text-primary mb-6 reveal">
+      Get in Touch
+    </span>
+    <h1 class="text-4xl md:text-5xl lg:text-6xl font-extrabold text-slate-900 dark:text-white mb-6 reveal reveal-delay-1">
+      Let's<span class="bg-gradient-to-r from-primary via-secondary to-accent bg-[length:200%_auto] bg-clip-text text-transparent animate-gradient"> Work Together</span>
+    </h1>
+    <p class="text-lg text-slate-600 dark:text-slate-400 max-w-2xl mx-auto reveal reveal-delay-2">
+      Have a project in mind or just want to say hello? Fill out the form below and I'll get back to you within 24–48 hours.
+    </p>
+  </div>
+
+  <!-- Background orbs -->
+  <div class="hero-orb hero-orb-1 opacity-[0.04] dark:opacity-[0.03]" aria-hidden="true"></div>
+</section>
+
+<!-- Contact Section -->
+<section class="pb-24">
+  <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+    <div class="grid grid-cols-1 lg:grid-cols-5 gap-12">
+
+      <!-- Contact Info Sidebar -->
+      <div class="lg:col-span-2 space-y-8 reveal">
+        <!-- Email Card -->
+        <div class="bg-white dark:bg-slate-900 rounded-2xl border border-slate-200 dark:border-slate-800 p-6 hover:border-primary/30 dark:hover:border-primary/40 transition-all duration-300">
+          <div class="w-12 h-12 rounded-xl bg-gradient-to-br from-primary/10 to-secondary/10 dark:from-primary/20 dark:to-secondary/20 flex items-center justify-center mb-4">
+            <svg class="w-6 h-6 text-primary" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"/>
+            </svg>
+          </div>
+          <h3 class="text-lg font-semibold text-slate-900 dark:text-white mb-1">Email</h3>
+          <p class="text-sm text-slate-500 dark:text-slate-400">daxsalvator@gmail.com</p>
+        </div>
+
+        <!-- Response Time Card -->
+        <div class="bg-white dark:bg-slate-900 rounded-2xl border border-slate-200 dark:border-slate-800 p-6 hover:border-secondary/30 dark:hover:border-secondary/40 transition-all duration-300">
+          <div class="w-12 h-12 rounded-xl bg-gradient-to-br from-secondary/10 to-accent/10 dark:from-secondary/20 dark:to-accent/20 flex items-center justify-center mb-4">
+            <svg class="w-6 h-6 text-secondary" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z"/>
+            </svg>
+          </div>
+          <h3 class="text-lg font-semibold text-slate-900 dark:text-white mb-1">Response Time</h3>
+          <p class="text-sm text-slate-500 dark:text-slate-400">Within 24–48 hours on business days</p>
+        </div>
+
+        <!-- Social Card -->
+        <div class="bg-white dark:bg-slate-900 rounded-2xl border border-slate-200 dark:border-slate-800 p-6 hover:border-accent/30 dark:hover:border-accent/40 transition-all duration-300">
+          <div class="w-12 h-12 rounded-xl bg-gradient-to-br from-accent/10 to-primary/10 dark:from-accent/20 dark:to-primary/20 flex items-center justify-center mb-4">
+            <svg class="w-6 h-6 text-accent" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13.828 10.172a4 4 0 00-5.656 0l-4 4a4 4 0 105.656 5.656l1.102-1.101m-.758-4.899a4 4 0 005.656 0l4-4a4 4 0 00-5.656-5.656l-1.1 1.1"/>
+            </svg>
+          </div>
+          <h3 class="text-lg font-semibold text-slate-900 dark:text-white mb-3">Connect</h3>
+          <div class="flex gap-3">
+            <a href="https://github.com/dax-salvator" target="_blank" rel="noopener noreferrer"
+               class="inline-flex items-center justify-center w-10 h-10 rounded-xl bg-slate-100 dark:bg-slate-800 text-slate-500 dark:text-slate-400 hover:bg-primary hover:text-white dark:hover:bg-primary transition-all duration-200"
+               aria-label="GitHub">
+              <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24"><path d="M12 0C5.374 0 0 5.373 0 12c0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23A11.509 11.509 0 0112 5.803c1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576C20.566 21.797 24 17.3 24 12c0-6.627-5.373-12-12-12z"/></svg>
+            </a>
+            <a href="https://linkedin.com/in/dax-salvator" target="_blank" rel="noopener noreferrer"
+               class="inline-flex items-center justify-center w-10 h-10 rounded-xl bg-slate-100 dark:bg-slate-800 text-slate-500 dark:text-slate-400 hover:bg-secondary hover:text-white dark:hover:bg-secondary transition-all duration-200"
+               aria-label="LinkedIn">
+              <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 01-2.063-2.065 2.064 2.064 0 112.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>
+            </a>
+            <a href="https://twitter.com/daxsalvator" target="_blank" rel="noopener noreferrer"
+               class="inline-flex items-center justify-center w-10 h-10 rounded-xl bg-slate-100 dark:bg-slate-800 text-slate-500 dark:text-slate-400 hover:bg-accent hover:text-white dark:hover:bg-accent transition-all duration-200"
+               aria-label="Twitter">
+              <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Contact Form -->
+      <div class="lg:col-span-3 reveal reveal-delay-1">
+        <div class="bg-white dark:bg-slate-900 rounded-2xl border border-slate-200 dark:border-slate-800 p-8 md:p-10">
+          {% if messages %}
+            {% for message in messages %}
+              <div class="flex items-start gap-4 p-4 mb-6 rounded-xl bg-emerald-50 dark:bg-emerald-900/20 border border-emerald-200 dark:border-emerald-800 text-emerald-800 dark:text-emerald-300">
+                <svg class="w-6 h-6 flex-shrink-0 mt-0.5" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                  <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"/>
+                </svg>
+                <div>
+                  <p class="font-medium text-sm">{{ message }}</p>
+                </div>
+              </div>
+            {% endfor %}
+          {% endif %}
+
+          <form method="post" novalidate>
+            {% csrf_token %}
+
+            <!-- Name & Email Row -->
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-6 mb-6">
+              <div>
+                <label for="{{ form.name.id_for_label }}" class="block text-sm font-medium text-slate-700 dark:text-slate-300 mb-2">
+                  {{ form.name.label }}
+                </label>
+                {{ form.name }}
+                {% if form.name.errors %}
+                  <div class="mt-1.5 text-xs text-red-500 dark:text-red-400">
+                    {% for error in form.name.errors %}<p>{{ error }}</p>{% endfor %}
+                  </div>
+                {% endif %}
+              </div>
+              <div>
+                <label for="{{ form.email.id_for_label }}" class="block text-sm font-medium text-slate-700 dark:text-slate-300 mb-2">
+                  {{ form.email.label }}
+                </label>
+                {{ form.email }}
+                {% if form.email.errors %}
+                  <div class="mt-1.5 text-xs text-red-500 dark:text-red-400">
+                    {% for error in form.email.errors %}<p>{{ error }}</p>{% endfor %}
+                  </div>
+                {% endif %}
+              </div>
+            </div>
+
+            <!-- Subject & Budget Row -->
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-6 mb-6">
+              <div>
+                <label for="{{ form.subject.id_for_label }}" class="block text-sm font-medium text-slate-700 dark:text-slate-300 mb-2">
+                  {{ form.subject.label }}
+                </label>
+                {{ form.subject }}
+                {% if form.subject.errors %}
+                  <div class="mt-1.5 text-xs text-red-500 dark:text-red-400">
+                    {% for error in form.subject.errors %}<p>{{ error }}</p>{% endfor %}
+                  </div>
+                {% endif %}
+              </div>
+              <div>
+                <label for="{{ form.budget.id_for_label }}" class="block text-sm font-medium text-slate-700 dark:text-slate-300 mb-2">
+                  {{ form.budget.label }}
+                </label>
+                {{ form.budget }}
+                {% if form.budget.errors %}
+                  <div class="mt-1.5 text-xs text-red-500 dark:text-red-400">
+                    {% for error in form.budget.errors %}<p>{{ error }}</p>{% endfor %}
+                  </div>
+                {% endif %}
+              </div>
+            </div>
+
+            <!-- Message -->
+            <div class="mb-6">
+              <label for="{{ form.message.id_for_label }}" class="block text-sm font-medium text-slate-700 dark:text-slate-300 mb-2">
+                {{ form.message.label }}
+              </label>
+              {{ form.message }}
+              {% if form.message.errors %}
+                <div class="mt-1.5 text-xs text-red-500 dark:text-red-400">
+                  {% for error in form.message.errors %}<p>{{ error }}</p>{% endfor %}
+                </div>
+              {% endif %}
+            </div>
+
+            <!-- Submit -->
+            <button type="submit"
+                    class="w-full inline-flex items-center justify-center px-6 py-3.5 rounded-xl text-sm font-semibold bg-primary text-white hover:bg-primary-dark shadow-md hover:shadow-lg hover:shadow-primary/25 active:scale-[0.97] transition-all duration-200">
+              <svg class="w-4 h-4 mr-2" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"/>
+              </svg>
+              Send Message
+            </button>
+          </form>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+{% endblock %}

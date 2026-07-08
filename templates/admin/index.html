@@ -1,0 +1,114 @@
+{% extends "admin/index.html" %}
+{% load i18n static log %}
+
+{% block extrastyle %}
+  {{ block.super }}
+  <link rel="stylesheet" href="{% static 'css/admin.css' %}">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <style>
+    body { font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif; }
+    #content h1 { font-family: 'Inter', sans-serif; font-weight: 700; font-size: 1.5rem; margin-bottom: 1rem; }
+    .dashboard #content { width: auto; max-width: 100%; }
+  </style>
+{% endblock %}
+
+{% block branding %}
+  <h1 id="site-name">
+    <a href="{% url 'admin:index' %}" class="dax-logo">
+      <span class="logo-icon">D</span>
+      Dax Salvator
+    </a>
+  </h1>
+{% endblock %}
+
+{% block usertools %}
+  <div id="user-tools">
+    {% if has_permission %}
+      <a href="/">{% translate 'View site' %}</a> /
+      <a href="{% url 'admin:logout' %}">{% translate 'Log out' %}</a>
+    {% endif %}
+  </div>
+{% endblock %}
+
+{% block nav-global %}{% endblock %}
+
+{% block content %}
+  <div id="content-main">
+    {% if app_list %}
+      <div style="display: grid; grid-template-columns: 1fr; gap: 0;">
+        {% for app in app_list %}
+          <div class="app-{{ app.app_label }} module" style="margin-bottom: 1rem;">
+            <h2 style="display: flex; align-items: center; gap: 0.5rem;">
+              {% if app.app_label == 'portfolio' %}<span>🎨</span>
+              {% elif app.app_label == 'blog' %}<span>📝</span>
+              {% elif app.app_label == 'contact' %}<span>📬</span>
+              {% elif app.app_label == 'auth' %}<span>🔐</span>
+              {% else %}<span>📦</span>{% endif %}
+              {{ app.name }}
+            </h2>
+            <table style="width: 100%;">
+              <caption style="display: none;">{{ app.name }}</caption>
+              {% for model in app.models %}
+                <tr class="model-{{ model.object_name|lower }}">
+                  {% if model.admin_url %}
+                    <th scope="row"><a href="{{ model.admin_url }}">{{ model.name }}</a></th>
+                  {% else %}
+                    <th scope="row">{{ model.name }}</th>
+                  {% endif %}
+
+                  {% if model.add_url %}
+                    <td><a href="{{ model.add_url }}" class="addlink">{% translate 'Add' %}</a></td>
+                  {% else %}
+                    <td>&nbsp;</td>
+                  {% endif %}
+
+                  {% if model.admin_url and model.admin_url != model.add_url %}
+                    <td><a href="{{ model.admin_url }}" class="changelink">{% translate 'Change' %}</a></td>
+                  {% else %}
+                    <td>&nbsp;</td>
+                  {% endif %}
+                </tr>
+              {% endfor %}
+            </table>
+          </div>
+        {% endfor %}
+      </div>
+    {% else %}
+      <p>{% translate "You don't have permission to view or edit anything." %}</p>
+    {% endif %}
+  </div>
+{% endblock %}
+
+{% block sidebar %}
+  <div id="content-related">
+    <div class="module" id="recent-actions-module">
+      <h2>{% translate 'Recent actions' %}</h2>
+      <h3>{% translate 'My actions' %}</h3>
+      {% get_admin_log 10 as admin_log %}
+      {% if not admin_log %}
+        <p>{% translate 'None available' %}</p>
+      {% else %}
+        <ul class="actionlist">
+          {% for entry in admin_log %}
+            <li class="{% if entry.is_addition %}addlink{% endif %}{% if entry.is_change %}changelink{% endif %}{% if entry.is_deletion %}deletelink{% endif %}">
+              <span class="quiet">
+                {% if entry.is_addition %}➕{% endif %}
+                {% if entry.is_change %}✏️{% endif %}
+                {% if entry.is_deletion %}🗑️{% endif %}
+                {% filter force_escape %}{{ entry.object_repr }}{% endfilter %}
+              </span>
+              <br>
+              {% if entry.content_type %}
+                <span class="mini quiet">{% filter capfirst %}{{ entry.content_type.name }}{% endfilter %}</span>
+              {% else %}
+                <span class="mini quiet">{% translate 'Unknown content' %}</span>
+              {% endif %}
+            </li>
+          {% endfor %}
+        </ul>
+      {% endif %}
+    </div>
+  </div>
+{% endblock %}

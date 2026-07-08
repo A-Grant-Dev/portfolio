@@ -1,0 +1,283 @@
+{% extends 'base.html' %}
+{% load static %}
+
+{% block meta_description %}About Dax Salvator — AI-Assisted Full-Stack Developer specializing in Django, HTMX, and modern web development.{% endblock %}
+
+{% block title %}About — Dax Salvator{% endblock %}
+
+{% block content %}
+
+<!-- About Hero -->
+<section class="relative pt-32 pb-20 overflow-hidden">
+  <div class="absolute inset-0 bg-gradient-to-b from-primary/5 via-transparent to-secondary/5 dark:from-primary/10 dark:via-transparent dark:to-secondary/5"></div>
+  <div class="relative max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
+    <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
+      <!-- Photo / Avatar -->
+      <div class="reveal">
+        <div class="relative mx-auto lg:mx-0 w-64 h-64 sm:w-80 sm:h-80 rounded-3xl overflow-hidden shadow-2xl shadow-primary/10">
+          <img src="{% static 'images/profile.jpeg' %}" alt="Dax Salvator" class="w-full h-full object-cover">
+          <!-- Decorative ring -->
+          <div class="absolute -inset-2 rounded-3xl border-2 border-primary/20 dark:border-primary/10 -z-10"></div>
+        </div>
+      </div>
+
+      <!-- Intro Text -->
+      <div class="reveal reveal-delay-1">
+        <span class="inline-flex items-center px-3 py-1 text-xs font-semibold rounded-full bg-primary/10 dark:bg-primary/20 text-primary mb-4">
+          About Me
+        </span>
+        <h1 class="text-4xl sm:text-5xl font-extrabold text-slate-900 dark:text-white leading-tight mb-6">
+          Hi, I'm
+          <span class="bg-gradient-to-r from-primary to-secondary bg-clip-text text-transparent">Dax Salvator</span>
+        </h1>
+        <p class="text-lg text-slate-600 dark:text-slate-400 leading-relaxed mb-4">
+          I'm a self-taught Full-Stack Developer with over a decade of experience building modern websites, web apps, and APIs — accelerated by AI-powered workflows.
+        </p>
+        <p class="text-lg text-slate-600 dark:text-slate-400 leading-relaxed">
+          My approach combines the speed of agentic AI development with the rigor of production-ready architecture. Every project I deliver is clean, scalable, and built to last.
+        </p>
+        <div class="flex flex-wrap gap-3 mt-8">
+          {% include 'partials/button.html' with url="/contact/" text="Let's Work Together" variant="primary" size="lg" %}
+          {% include 'partials/button.html' with url="/projects/" text="View My Work" variant="secondary" size="lg" %}
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Background orbs -->
+  <div class="hero-orb hero-orb-1 opacity-[0.04] dark:opacity-[0.03]" aria-hidden="true"></div>
+</section>
+
+<!-- My Story -->
+<section class="pb-24">
+  <div class="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8">
+    <div class="reveal">
+      <h2 class="text-2xl sm:text-3xl font-bold text-slate-900 dark:text-white mb-6">My Story</h2>
+      <div class="prose prose-slate dark:prose-invert max-w-none
+                  prose-a:text-primary prose-a:no-underline hover:prose-a:underline
+                  prose-headings:text-slate-900 dark:prose-headings:text-white">
+        <p class="text-base text-slate-600 dark:text-slate-400 leading-relaxed">
+          I've been coding since I was a kid — starting with Scratch, then HTML and CSS, and quickly falling down the rabbit hole of software development. Being self-taught and homeschooled, I learned to solve problems by taking things apart and figuring out how they worked, whether that was code, computer hardware, or electronics.
+        </p>
+        <p class="text-base text-slate-600 dark:text-slate-400 leading-relaxed mt-4">
+          Over the years I've worked across the full stack using frameworks like Django, Laravel, CakePHP, and WordPress, and built frontends with Vue, React, and Angular. I've also set up servers, configured networks, and even done some electronics work — so I understand the full lifecycle of a project from hardware to deployment.
+        </p>
+        <p class="text-base text-slate-600 dark:text-slate-400 leading-relaxed mt-4">
+          What sets my work apart today is AI acceleration. I use agentic workflows and cutting-edge tools to deliver production-ready code up to 3x faster — without cutting corners on quality, testing, or documentation.
+        </p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Skills & Technologies -->
+<section class="pb-24 bg-slate-50 dark:bg-slate-900/50">
+  <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-24">
+    {% include 'partials/section_header.html' with badge="Skills" title="Technologies I Work With" subtitle="A curated set of tools and technologies I use to deliver modern, production-ready applications." %}
+
+    <div class="mt-16 grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-4 gap-4">
+      <!-- Skill items -->
+      <div class="group bg-white dark:bg-slate-900 rounded-2xl border border-slate-200 dark:border-slate-800 p-6 text-center hover:border-primary/30 dark:hover:border-primary/40 hover:shadow-lg hover:shadow-primary/5 dark:hover:shadow-primary/10 transition-all duration-300 hover:-translate-y-1">
+        <div class="w-12 h-12 rounded-xl bg-primary/10 dark:bg-primary/20 flex items-center justify-center mx-auto mb-3 group-hover:scale-110 transition-transform duration-300">
+          <span class="text-lg font-bold text-primary">DJ</span>
+        </div>
+        <h3 class="text-sm font-semibold text-slate-900 dark:text-white">Django</h3>
+      </div>
+
+      <div class="group bg-white dark:bg-slate-900 rounded-2xl border border-slate-200 dark:border-slate-800 p-6 text-center hover:border-secondary/30 dark:hover:border-secondary/40 hover:shadow-lg hover:shadow-secondary/5 dark:hover:shadow-secondary/10 transition-all duration-300 hover:-translate-y-1">
+        <div class="w-12 h-12 rounded-xl bg-secondary/10 dark:bg-secondary/20 flex items-center justify-center mx-auto mb-3 group-hover:scale-110 transition-transform duration-300">
+          <span class="text-lg font-bold text-secondary">DRF</span>
+        </div>
+        <h3 class="text-sm font-semibold text-slate-900 dark:text-white">Django REST</h3>
+      </div>
+
+      <div class="group bg-white dark:bg-slate-900 rounded-2xl border border-slate-200 dark:border-slate-800 p-6 text-center hover:border-accent/30 dark:hover:border-accent/40 hover:shadow-lg hover:shadow-accent/5 dark:hover:shadow-accent/10 transition-all duration-300 hover:-translate-y-1">
+        <div class="w-12 h-12 rounded-xl bg-accent/10 dark:bg-accent/20 flex items-center justify-center mx-auto mb-3 group-hover:scale-110 transition-transform duration-300">
+          <span class="text-lg font-bold text-accent">LA</span>
+        </div>
+        <h3 class="text-sm font-semibold text-slate-900 dark:text-white">Laravel</h3>
+      </div>
+
+      <div class="group bg-white dark:bg-slate-900 rounded-2xl border border-slate-200 dark:border-slate-800 p-6 text-center hover:border-primary/30 dark:hover:border-primary/40 hover:shadow-lg hover:shadow-primary/5 dark:hover:shadow-primary/10 transition-all duration-300 hover:-translate-y-1">
+        <div class="w-12 h-12 rounded-xl bg-primary/10 dark:bg-primary/20 flex items-center justify-center mx-auto mb-3 group-hover:scale-110 transition-transform duration-300">
+          <span class="text-lg font-bold text-primary">WP</span>
+        </div>
+        <h3 class="text-sm font-semibold text-slate-900 dark:text-white">WordPress</h3>
+      </div>
+
+      <div class="group bg-white dark:bg-slate-900 rounded-2xl border border-slate-200 dark:border-slate-800 p-6 text-center hover:border-secondary/30 dark:hover:border-secondary/40 hover:shadow-lg hover:shadow-secondary/5 dark:hover:shadow-secondary/10 transition-all duration-300 hover:-translate-y-1">
+        <div class="w-12 h-12 rounded-xl bg-secondary/10 dark:bg-secondary/20 flex items-center justify-center mx-auto mb-3 group-hover:scale-110 transition-transform duration-300">
+          <span class="text-lg font-bold text-secondary">VU</span>
+        </div>
+        <h3 class="text-sm font-semibold text-slate-900 dark:text-white">Vue.js</h3>
+      </div>
+
+      <div class="group bg-white dark:bg-slate-900 rounded-2xl border border-slate-200 dark:border-slate-800 p-6 text-center hover:border-accent/30 dark:hover:border-accent/40 hover:shadow-lg hover:shadow-accent/5 dark:hover:shadow-accent/10 transition-all duration-300 hover:-translate-y-1">
+        <div class="w-12 h-12 rounded-xl bg-accent/10 dark:bg-accent/20 flex items-center justify-center mx-auto mb-3 group-hover:scale-110 transition-transform duration-300">
+          <span class="text-lg font-bold text-accent">RC</span>
+        </div>
+        <h3 class="text-sm font-semibold text-slate-900 dark:text-white">React</h3>
+      </div>
+
+      <div class="group bg-white dark:bg-slate-900 rounded-2xl border border-slate-200 dark:border-slate-800 p-6 text-center hover:border-primary/30 dark:hover:border-primary/40 hover:shadow-lg hover:shadow-primary/5 dark:hover:shadow-primary/10 transition-all duration-300 hover:-translate-y-1">
+        <div class="w-12 h-12 rounded-xl bg-primary/10 dark:bg-primary/20 flex items-center justify-center mx-auto mb-3 group-hover:scale-110 transition-transform duration-300">
+          <span class="text-lg font-bold text-primary">AG</span>
+        </div>
+        <h3 class="text-sm font-semibold text-slate-900 dark:text-white">Angular</h3>
+      </div>
+
+      <div class="group bg-white dark:bg-slate-900 rounded-2xl border border-slate-200 dark:border-slate-800 p-6 text-center hover:border-secondary/30 dark:hover:border-secondary/40 hover:shadow-lg hover:shadow-secondary/5 dark:hover:shadow-secondary/10 transition-all duration-300 hover:-translate-y-1">
+        <div class="w-12 h-12 rounded-xl bg-secondary/10 dark:bg-secondary/20 flex items-center justify-center mx-auto mb-3 group-hover:scale-110 transition-transform duration-300">
+          <span class="text-lg font-bold text-secondary">PY</span>
+        </div>
+        <h3 class="text-sm font-semibold text-slate-900 dark:text-white">Python</h3>
+      </div>
+
+      <div class="group bg-white dark:bg-slate-900 rounded-2xl border border-slate-200 dark:border-slate-800 p-6 text-center hover:border-accent/30 dark:hover:border-accent/40 hover:shadow-lg hover:shadow-accent/5 dark:hover:shadow-accent/10 transition-all duration-300 hover:-translate-y-1">
+        <div class="w-12 h-12 rounded-xl bg-accent/10 dark:bg-accent/20 flex items-center justify-center mx-auto mb-3 group-hover:scale-110 transition-transform duration-300">
+          <span class="text-lg font-bold text-accent">PHP</span>
+        </div>
+        <h3 class="text-sm font-semibold text-slate-900 dark:text-white">PHP</h3>
+      </div>
+
+      <div class="group bg-white dark:bg-slate-900 rounded-2xl border border-slate-200 dark:border-slate-800 p-6 text-center hover:border-primary/30 dark:hover:border-primary/40 hover:shadow-lg hover:shadow-primary/5 dark:hover:shadow-primary/10 transition-all duration-300 hover:-translate-y-1">
+        <div class="w-12 h-12 rounded-xl bg-primary/10 dark:bg-primary/20 flex items-center justify-center mx-auto mb-3 group-hover:scale-110 transition-transform duration-300">
+          <span class="text-lg font-bold text-primary">MY</span>
+        </div>
+        <h3 class="text-sm font-semibold text-slate-900 dark:text-white">MySQL</h3>
+      </div>
+
+      <div class="group bg-white dark:bg-slate-900 rounded-2xl border border-slate-200 dark:border-slate-800 p-6 text-center hover:border-secondary/30 dark:hover:border-secondary/40 hover:shadow-lg hover:shadow-secondary/5 dark:hover:shadow-secondary/10 transition-all duration-300 hover:-translate-y-1">
+        <div class="w-12 h-12 rounded-xl bg-secondary/10 dark:bg-secondary/20 flex items-center justify-center mx-auto mb-3 group-hover:scale-110 transition-transform duration-300">
+          <span class="text-lg font-bold text-secondary">CP</span>
+        </div>
+        <h3 class="text-sm font-semibold text-slate-900 dark:text-white">CakePHP</h3>
+      </div>
+
+      <div class="group bg-white dark:bg-slate-900 rounded-2xl border border-slate-200 dark:border-slate-800 p-6 text-center hover:border-accent/30 dark:hover:border-accent/40 hover:shadow-lg hover:shadow-accent/5 dark:hover:shadow-accent/10 transition-all duration-300 hover:-translate-y-1">
+        <div class="w-12 h-12 rounded-xl bg-accent/10 dark:bg-accent/20 flex items-center justify-center mx-auto mb-3 group-hover:scale-110 transition-transform duration-300">
+          <span class="text-lg font-bold text-accent">HT</span>
+        </div>
+        <h3 class="text-sm font-semibold text-slate-900 dark:text-white">HTMX</h3>
+      </div>
+
+      <div class="group bg-white dark:bg-slate-900 rounded-2xl border border-slate-200 dark:border-slate-800 p-6 text-center hover:border-primary/30 dark:hover:border-primary/40 hover:shadow-lg hover:shadow-primary/5 dark:hover:shadow-primary/10 transition-all duration-300 hover:-translate-y-1">
+        <div class="w-12 h-12 rounded-xl bg-primary/10 dark:bg-primary/20 flex items-center justify-center mx-auto mb-3 group-hover:scale-110 transition-transform duration-300">
+          <span class="text-lg font-bold text-primary">TW</span>
+        </div>
+        <h3 class="text-sm font-semibold text-slate-900 dark:text-white">Tailwind CSS</h3>
+      </div>
+
+      <div class="group bg-white dark:bg-slate-900 rounded-2xl border border-slate-200 dark:border-slate-800 p-6 text-center hover:border-secondary/30 dark:hover:border-secondary/40 hover:shadow-lg hover:shadow-secondary/5 dark:hover:shadow-secondary/10 transition-all duration-300 hover:-translate-y-1">
+        <div class="w-12 h-12 rounded-xl bg-secondary/10 dark:bg-secondary/20 flex items-center justify-center mx-auto mb-3 group-hover:scale-110 transition-transform duration-300">
+          <span class="text-lg font-bold text-secondary">DC</span>
+        </div>
+        <h3 class="text-sm font-semibold text-slate-900 dark:text-white">Docker</h3>
+      </div>
+
+      <div class="group bg-white dark:bg-slate-900 rounded-2xl border border-slate-200 dark:border-slate-800 p-6 text-center hover:border-accent/30 dark:hover:border-accent/40 hover:shadow-lg hover:shadow-accent/5 dark:hover:shadow-accent/10 transition-all duration-300 hover:-translate-y-1">
+        <div class="w-12 h-12 rounded-xl bg-accent/10 dark:bg-accent/20 flex items-center justify-center mx-auto mb-3 group-hover:scale-110 transition-transform duration-300">
+          <span class="text-lg font-bold text-accent">EL</span>
+        </div>
+        <h3 class="text-sm font-semibold text-slate-900 dark:text-white">Electronics</h3>
+      </div>
+
+      <div class="group bg-white dark:bg-slate-900 rounded-2xl border border-slate-200 dark:border-slate-800 p-6 text-center hover:border-primary/30 dark:hover:border-primary/40 hover:shadow-lg hover:shadow-primary/5 dark:hover:shadow-primary/10 transition-all duration-300 hover:-translate-y-1">
+        <div class="w-12 h-12 rounded-xl bg-primary/10 dark:bg-primary/20 flex items-center justify-center mx-auto mb-3 group-hover:scale-110 transition-transform duration-300">
+          <span class="text-lg font-bold text-primary">AI</span>
+        </div>
+        <h3 class="text-sm font-semibold text-slate-900 dark:text-white">AI/LLM APIs</h3>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- How I Work -->
+<section class="pb-24">
+  <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-24">
+    {% include 'partials/section_header.html' with badge="Approach" title="How I Work With Clients" subtitle="A partnership built on transparency, communication, and results." %}
+
+    <div class="mt-16 grid grid-cols-1 md:grid-cols-3 gap-8">
+      <div class="reveal reveal-delay-1 p-8 bg-white dark:bg-slate-900 rounded-2xl border border-slate-200 dark:border-slate-800 hover:border-primary/30 dark:hover:border-primary/40 transition-all duration-300">
+        <div class="w-14 h-14 rounded-2xl bg-primary/10 dark:bg-primary/20 flex items-center justify-center mb-5">
+          <span class="text-2xl font-bold text-primary">1</span>
+        </div>
+        <h3 class="text-xl font-bold text-slate-900 dark:text-white mb-3">Listen & Plan</h3>
+        <p class="text-sm text-slate-600 dark:text-slate-400 leading-relaxed">I start by understanding your goals, challenges, and vision. Together, we define scope, timeline, and success metrics — no assumptions.</p>
+      </div>
+
+      <div class="reveal reveal-delay-2 p-8 bg-white dark:bg-slate-900 rounded-2xl border border-slate-200 dark:border-slate-800 hover:border-secondary/30 dark:hover:border-secondary/40 transition-all duration-300">
+        <div class="w-14 h-14 rounded-2xl bg-secondary/10 dark:bg-secondary/20 flex items-center justify-center mb-5">
+          <span class="text-2xl font-bold text-secondary">2</span>
+        </div>
+        <h3 class="text-xl font-bold text-slate-900 dark:text-white mb-3">Build & Iterate</h3>
+        <p class="text-sm text-slate-600 dark:text-slate-400 leading-relaxed">AI-accelerated development with weekly updates and live demos. You see real progress and provide feedback at every stage.</p>
+      </div>
+
+      <div class="reveal reveal-delay-3 p-8 bg-white dark:bg-slate-900 rounded-2xl border border-slate-200 dark:border-slate-800 hover:border-accent/30 dark:hover:border-accent/40 transition-all duration-300">
+        <div class="w-14 h-14 rounded-2xl bg-accent/10 dark:bg-accent/20 flex items-center justify-center mb-5">
+          <span class="text-2xl font-bold text-accent">3</span>
+        </div>
+        <h3 class="text-xl font-bold text-slate-900 dark:text-white mb-3">Launch & Support</h3>
+        <p class="text-sm text-slate-600 dark:text-slate-400 leading-relaxed">I handle deployment, testing, and monitoring. Every project includes <strong>1 month of post-deployment support</strong> at no extra cost. Ongoing maintenance is available as a paid service.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Testimonials -->
+{% if testimonials %}
+<section class="pb-24 bg-slate-50 dark:bg-slate-900/50">
+  <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-24">
+    {% include 'partials/section_header.html' with badge="Testimonials" title="What Clients Say" subtitle="Real feedback from real partnerships." %}
+
+    <div class="mt-16 grid grid-cols-1 md:grid-cols-3 gap-8">
+      {% for testimonial in testimonials %}
+        <div class="bg-white dark:bg-slate-900 rounded-2xl border border-slate-200 dark:border-slate-800 p-8 hover:shadow-lg hover:border-primary/30 dark:hover:border-primary/40 transition-all duration-300 reveal">
+          <div class="flex items-center gap-0.5 mb-4">
+            {% for i in "12345"|make_list %}
+              {% if forloop.counter <= testimonial.rating %}
+                <svg class="w-5 h-5 text-amber-400" fill="currentColor" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
+              {% else %}
+                <svg class="w-5 h-5 text-slate-200 dark:text-slate-700" fill="currentColor" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
+              {% endif %}
+            {% endfor %}
+          </div>
+          <blockquote class="text-sm text-slate-600 dark:text-slate-400 leading-relaxed mb-6">"{{ testimonial.content }}"</blockquote>
+          <div class="flex items-center gap-3">
+            {% if testimonial.avatar %}
+              <img src="{{ testimonial.avatar.url }}" alt="{{ testimonial.name }}" class="w-10 h-10 rounded-full object-cover">
+            {% else %}
+              <div class="w-10 h-10 rounded-full bg-gradient-to-br from-primary/20 to-secondary/20 dark:from-primary/30 dark:to-secondary/30 flex items-center justify-center text-sm font-semibold text-primary">{{ testimonial.name|first }}</div>
+            {% endif %}
+            <div>
+              <div class="text-sm font-semibold text-slate-900 dark:text-white">{{ testimonial.name }}</div>
+              <div class="text-xs text-slate-500 dark:text-slate-400">{{ testimonial.title }}{% if testimonial.company %}, {{ testimonial.company }}{% endif %}</div>
+            </div>
+          </div>
+        </div>
+      {% endfor %}
+    </div>
+  </div>
+</section>
+{% endif %}
+
+<!-- Resume / CTA Section -->
+<section class="pb-24">
+  <div class="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8">
+    <div class="relative overflow-hidden rounded-3xl bg-gradient-to-br from-slate-900 via-slate-800 to-slate-900 dark:from-slate-950 dark:via-slate-900 dark:to-slate-950 p-10 md:p-14 text-center reveal">
+      <div class="absolute inset-0 bg-[url('data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iNjAiIGhlaWdodD0iNjAiIHZpZXdCb3g9IjAgMCA2MCA2MCIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj48ZyBmaWxsPSJub25lIiBmaWxsLXJ1bGU9ImV2ZW5vZGQiPjxnIGZpbGw9IiNmZmYiIGZpbGwtb3BhY2l0eT0iMC4wMyI+PGNpcmNsZSBjeD0iMzAiIGN5PSIzMCIgcj0iMiIvPjwvZz48L2c+PC9zdmc+')] opacity-50" aria-hidden="true"></div>
+      <div class="relative z-10">
+        <h2 class="text-2xl md:text-3xl font-bold text-white mb-4">Want to Work Together?</h2>
+        <p class="text-slate-300 max-w-lg mx-auto mb-8">
+          Reach out through the contact form and I'll get back to you within 24–48 hours with a tailored proposal.
+        </p>
+        <div class="flex flex-wrap justify-center gap-4">
+          {% include 'partials/button.html' with url="/contact/" text="Start a Project" variant="primary" size="lg" %}
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+{% endblock %}

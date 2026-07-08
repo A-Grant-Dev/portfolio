@@ -1,7 +1,6 @@
 from django.urls import path
-
-app_name = 'contact'
+from . import views
 
 urlpatterns = [
-    # URLs will be added in Phase 10
+    path('', views.contact, name='contact'),
 ]

@@ -1,19 +1,5 @@
-<!-- Badge Component -->
-<!-- Usage: {% include 'partials/badge.html' with text="Django" variant="primary" %} -->
-{% if variant == "primary" %}
-    <span class="inline-flex items-center px-3 py-1 text-sm font-semibold text-primary-700 dark:text-primary-300 bg-primary-100 dark:bg-primary-900/30 rounded-full">
-        {{ text }}
-    </span>
-{% elif variant == "success" %}
-    <span class="inline-flex items-center px-3 py-1 text-sm font-semibold text-green-700 dark:text-green-300 bg-green-100 dark:bg-green-900/30 rounded-full">
-        {{ text }}
-    </span>
-{% elif variant == "accent" %}
-    <span class="inline-flex items-center px-3 py-1 text-sm font-semibold text-purple-700 dark:text-purple-300 bg-purple-100 dark:bg-purple-900/30 rounded-full">
-        {{ text }}
-    </span>
-{% else %}
-    <span class="inline-flex items-center px-3 py-1 text-sm font-semibold text-slate-700 dark:text-slate-300 bg-slate-100 dark:bg-slate-800 rounded-full">
-        {{ text }}
-    </span>
-{% endif %}
+<span class="inline-flex items-center px-3 py-1 text-xs font-semibold rounded-full
+  {% if variant == 'primary' %}bg-primary/10 dark:bg-primary/20 text-primary{% elif variant == 'secondary' %}bg-secondary/10 dark:bg-secondary/20 text-secondary{% elif variant == 'accent' %}bg-accent/10 dark:bg-accent/20 text-accent{% elif variant == 'success' %}bg-emerald-100 dark:bg-emerald-900/30 text-emerald-700 dark:text-emerald-400{% elif variant == 'warning' %}bg-amber-100 dark:bg-amber-900/30 text-amber-700 dark:text-amber-400{% else %}bg-slate-100 dark:bg-slate-800 text-slate-600 dark:text-slate-400{% endif %}
+  {{ extra_class }}">
+  {{ text }}
+</span>

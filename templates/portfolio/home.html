@@ -1,86 +1,462 @@
 {% extends 'base.html' %}
+{% load static %}
 
-{% block title %}Home - AI-Assisted Full-Stack Developer{% endblock %}
+{% block meta_description %}AI-Assisted Full-Stack Developer — I build modern websites, web apps, and APIs faster with AI assistance. Let's build something great together.{% endblock %}
 
-{% block page_meta %}
-<meta name="description" content="AI-Assisted Full-Stack Developer specializing in Django, HTMX, and modern web development. I build production-ready applications 3x faster with AI.">
-<meta property="og:title" content="Home - AI-Assisted Full-Stack Developer">
-<meta property="og:description" content="AI-Assisted Full-Stack Developer specializing in Django, HTMX, and modern web development. I build production-ready applications 3x faster with AI.">
-{% endblock %}
+{% block title %}Dax Salvator — AI-Assisted Full-Stack Developer{% endblock %}
 
 {% block content %}
 <!-- Hero Section -->
-<section class="relative min-h-screen flex items-center justify-center overflow-hidden bg-gradient-to-br from-slate-50 via-primary-50 to-accent-50 dark:from-slate-900 dark:via-slate-900 dark:to-slate-900 pt-16">
-    <!-- Animated Background -->
-    <div class="absolute inset-0 overflow-hidden">
-        <div class="absolute -top-1/2 -left-1/2 w-full h-full bg-gradient-to-br from-primary-400/20 to-accent-400/20 rounded-full blur-3xl animate-pulse"></div>
-        <div class="absolute -bottom-1/2 -right-1/2 w-full h-full bg-gradient-to-tl from-accent-400/20 to-primary-400/20 rounded-full blur-3xl animate-pulse" style="animation-delay: 1s;"></div>
+<section class="relative min-h-screen flex items-center justify-center overflow-hidden">
+  <!-- Animated gradient orbs -->
+  <div class="absolute inset-0 bg-gradient-to-br from-primary/5 via-transparent to-secondary/5 dark:from-primary/8 dark:via-transparent dark:to-secondary/8"></div>
+  <div class="absolute inset-0">
+    <div class="hero-orb hero-orb-1"></div>
+    <div class="hero-orb hero-orb-2"></div>
+    <div class="hero-orb hero-orb-3"></div>
+  </div>
+
+  <!-- Grid overlay -->
+  <div class="absolute inset-0 opacity-[0.03] dark:opacity-[0.05]" style="background-image: linear-gradient(rgba(59,130,246,0.3) 1px, transparent 1px), linear-gradient(90deg, rgba(59,130,246,0.3) 1px, transparent 1px); background-size: 60px 60px;"></div>
+
+  <div class="relative max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center py-32">
+    <div class="animate-fade-up">
+      {% include 'partials/badge.html' with text="Now accepting new clients" variant="primary" extra_class="mb-6" %}
     </div>
-    
-    <div class="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
-        <div class="mb-6">
-            <span class="inline-block px-4 py-2 bg-gradient-to-r from-primary-600 to-accent-600 text-white text-sm font-semibold rounded-full">
-                🤖 AI-Powered Development
-            </span>
-        </div>
-        
-        <h1 class="text-5xl md:text-7xl font-bold text-slate-900 dark:text-white mb-6">
-            AI-Assisted<br/>
-            <span class="bg-gradient-to-r from-primary-600 to-accent-600 bg-clip-text text-transparent">
-                Full-Stack Developer
-            </span>
-        </h1>
-        
-        <p class="text-xl md:text-2xl text-slate-600 dark:text-slate-300 mb-8 max-w-3xl mx-auto">
-            I build modern websites, web apps, and APIs — <span class="font-semibold text-primary-600 dark:text-primary-400">3x faster</span> with AI assistance
-        </p>
-        
-        <div class="flex flex-col sm:flex-row gap-4 justify-center mb-16">
-            {% include 'partials/button.html' with text="View My Work" url="#projects" variant="primary" icon_right=True %}
-            {% include 'partials/button.html' with text="Let's Talk" url="/contact/" variant="secondary" %}
-        </div>
-        
-        <!-- Stats Bar -->
-        <div class="grid grid-cols-1 md:grid-cols-3 gap-8 max-w-3xl mx-auto">
-            <div class="bg-white/50 dark:bg-slate-800/50 backdrop-blur-sm rounded-xl p-6 border border-slate-200 dark:border-slate-700">
-                <div class="text-4xl font-bold bg-gradient-to-r from-primary-600 to-accent-600 bg-clip-text text-transparent mb-2">
-                    50+
-                </div>
-                <div class="text-slate-600 dark:text-slate-400">Projects Delivered</div>
-            </div>
-            <div class="bg-white/50 dark:bg-slate-800/50 backdrop-blur-sm rounded-xl p-6 border border-slate-200 dark:border-slate-700">
-                <div class="text-4xl font-bold bg-gradient-to-r from-primary-600 to-accent-600 bg-clip-text text-transparent mb-2">
-                    3x
-                </div>
-                <div class="text-slate-600 dark:text-slate-400">Faster via AI</div>
-            </div>
-            <div class="bg-white/50 dark:bg-slate-800/50 backdrop-blur-sm rounded-xl p-6 border border-slate-200 dark:border-slate-700">
-                <div class="text-4xl font-bold bg-gradient-to-r from-primary-600 to-accent-600 bg-clip-text text-transparent mb-2">
-                    100%
-                </div>
-                <div class="text-slate-600 dark:text-slate-400">Client Satisfaction</div>
-            </div>
-        </div>
-        
-        <div class="mt-12">
-            <p class="text-sm text-slate-500 dark:text-slate-500">
-                ✅ Phase 2 Complete - Design system with dark mode implemented!
-            </p>
-        </div>
+
+    <div class="animate-fade-up animation-delay-200">
+      <h1 class="text-4xl sm:text-5xl md:text-6xl lg:text-7xl font-extrabold text-slate-900 dark:text-white leading-tight">
+        AI-Assisted
+        <span class="bg-gradient-to-r from-primary via-secondary to-accent bg-clip-text text-transparent bg-[length:200%_auto] animate-gradient">Full-Stack</span>
+        Developer
+      </h1>
     </div>
-    
-    <!-- Scroll Indicator -->
-    <div class="absolute bottom-8 left-1/2 transform -translate-x-1/2 animate-bounce">
-        <svg class="w-6 h-6 text-slate-400" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 14l-7 7m0 0l-7-7m7 7V3"></path>
-        </svg>
+
+    <div class="animate-fade-up animation-delay-400">
+      <p class="mt-6 text-lg sm:text-xl text-slate-600 dark:text-slate-400 max-w-2xl mx-auto leading-relaxed">
+        I build modern websites, web apps, and APIs — faster with AI assistance.
+        Production-ready code, delivered with transparency and care.
+      </p>
     </div>
+
+    <div class="animate-fade-up animation-delay-600 mt-10 flex flex-col sm:flex-row items-center justify-center gap-4">
+      {% include 'partials/button.html' with url="#values" text="Why Work With Me" variant="primary" size="lg" icon="↓" %}
+      {% include 'partials/button.html' with url="/contact/" text="Let's Talk" variant="secondary" size="lg" %}
+    </div>
+
+    <!-- Stats -->
+    <div class="animate-fade-up animation-delay-800 mt-20 grid grid-cols-1 sm:grid-cols-3 gap-6 max-w-2xl mx-auto">
+      <div class="stats-card group p-5 rounded-xl bg-white/50 dark:bg-slate-900/50 backdrop-blur-sm border border-slate-200 dark:border-slate-800 hover:border-primary/40 dark:hover:border-primary/50 hover:shadow-lg hover:shadow-primary/5 dark:hover:shadow-primary/10 transition-all duration-300 hover:-translate-y-1">
+        <div class="text-3xl font-bold bg-gradient-to-r from-primary to-secondary bg-clip-text text-transparent">50+</div>
+        <div class="mt-1 text-sm text-slate-500 dark:text-slate-400 group-hover:text-slate-700 dark:group-hover:text-slate-300 transition-colors">Projects Delivered</div>
+      </div>
+      <div class="stats-card group p-5 rounded-xl bg-white/50 dark:bg-slate-900/50 backdrop-blur-sm border border-slate-200 dark:border-slate-800 hover:border-secondary/40 dark:hover:border-secondary/50 hover:shadow-lg hover:shadow-secondary/5 dark:hover:shadow-secondary/10 transition-all duration-300 hover:-translate-y-1">
+        <div class="text-3xl font-bold bg-gradient-to-r from-secondary to-accent bg-clip-text text-transparent">3x</div>
+        <div class="mt-1 text-sm text-slate-500 dark:text-slate-400 group-hover:text-slate-700 dark:group-hover:text-slate-300 transition-colors">Faster via AI</div>
+      </div>
+      <div class="stats-card group p-5 rounded-xl bg-white/50 dark:bg-slate-900/50 backdrop-blur-sm border border-slate-200 dark:border-slate-800 hover:border-accent/40 dark:hover:border-accent/50 hover:shadow-lg hover:shadow-accent/5 dark:hover:shadow-accent/10 transition-all duration-300 hover:-translate-y-1">
+        <div class="text-3xl font-bold bg-gradient-to-r from-accent to-primary bg-clip-text text-transparent">100%</div>
+        <div class="mt-1 text-sm text-slate-500 dark:text-slate-400 group-hover:text-slate-700 dark:group-hover:text-slate-300 transition-colors">Client Satisfaction</div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Scroll indicator -->
+  <div class="absolute bottom-8 left-1/2 -translate-x-1/2 animate-bounce">
+    <svg class="w-6 h-6 text-slate-400 dark:text-slate-600" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+      <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 14l-7 7m0 0l-7-7m7 7V3"/>
+    </svg>
+  </div>
 </section>
 
-<!-- Placeholder for future sections -->
-<section id="projects" class="py-20 bg-white dark:bg-slate-900">
-    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-        {% include 'partials/section_header.html' with title="Featured Projects" subtitle="Check back soon for case studies and portfolio work" centered=True %}
+<!-- Value Proposition: Bento Grid -->
+<section id="values" class="py-24 bg-white dark:bg-slate-950">
+  <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+    {% include 'partials/section_header.html' with badge="Why Me" title="Why Work With Me?" subtitle="Four pillars that define every project I deliver — from concept to production." %}
+
+    <div class="mt-16 grid grid-cols-1 md:grid-cols-3 gap-6" style="grid-auto-rows: minmax(200px, auto);">
+      <!-- Tile 1: AI-Accelerated (tall, spans 2 rows) -->
+      <div class="bento-tile reveal reveal-delay-1 md:row-span-2 relative overflow-hidden rounded-2xl border border-slate-200 dark:border-slate-800 bg-gradient-to-br from-primary/5 to-secondary/5 dark:from-primary/10 dark:to-secondary/5 p-8 group cursor-default">
+        <div class="absolute inset-0 bg-gradient-to-br from-primary/0 via-transparent to-primary/5 opacity-0 group-hover:opacity-100 transition-opacity duration-500"></div>
+        <div class="relative h-full flex flex-col">
+          <div class="w-12 h-12 rounded-xl bg-primary/10 dark:bg-primary/20 flex items-center justify-center mb-4 group-hover:scale-110 group-hover:rotate-[-5deg] transition-all duration-500">
+            <svg class="w-6 h-6 text-primary" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M9.75 3.104v5.714a2.25 2.25 0 01-.659 1.591L5 14.5M9.75 3.104c-.251.023-.501.05-.75.082m.75-.082a24.301 24.301 0 014.5 0m0 0v5.714c0 .597.237 1.17.659 1.591L19.8 15.3M14.25 3.104c.251.023.501.05.75.082M19.8 15.3l-1.57.393A9.065 9.065 0 0112 15a9.065 9.065 0 00-6.23.693L5 14.5m14.8.8l1.402 1.402c1.232 1.232.65 3.318-1.067 3.611A48.309 48.309 0 0112 21c-2.773 0-5.491-.235-8.135-.687-1.718-.293-2.3-2.379-1.067-3.61L5 14.5"/>
+            </svg>
+          </div>
+          <h3 class="text-xl font-bold text-slate-900 dark:text-white mb-3">AI-Accelerated Development</h3>
+          <p class="text-sm text-slate-600 dark:text-slate-400 leading-relaxed flex-1">I use agentic workflows and cutting-edge AI tools to deliver production-ready code up to 3x faster — without compromising quality.</p>
+          <div class="mt-4 flex items-center text-xs font-medium text-primary">
+            <span class="flex items-center gap-1.5">
+              <svg class="w-3.5 h-3.5" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"/></svg>
+              Rapid prototyping
+            </span>
+            <span class="mx-3 w-1 h-1 rounded-full bg-primary/40"></span>
+            <span class="flex items-center gap-1.5">
+              <svg class="w-3.5 h-3.5" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"/></svg>
+              Code generation
+            </span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Tile 2: Production-Ready (spans 2 cols horizontally) -->
+      <div class="bento-tile reveal reveal-delay-1 md:col-span-2 relative overflow-hidden rounded-2xl border border-slate-200 dark:border-slate-800 bg-gradient-to-br from-secondary/5 to-accent/5 dark:from-secondary/10 dark:to-accent/5 p-8 group cursor-default">
+        <div class="absolute top-0 right-0 w-32 h-32 bg-secondary/5 rounded-full -translate-y-1/2 translate-x-1/2 group-hover:scale-150 transition-transform duration-700"></div>
+        <div class="relative h-full flex flex-col justify-center">
+          <div class="flex items-center gap-4 mb-4">
+            <div class="w-12 h-12 rounded-xl bg-secondary/10 dark:bg-secondary/20 flex items-center justify-center flex-shrink-0 group-hover:scale-110 transition-transform duration-500">
+              <svg class="w-6 h-6 text-secondary" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M3.75 6.75h16.5M3.75 12h16.5m-16.5 5.25h16.5"/>
+              </svg>
+            </div>
+            <h3 class="text-xl font-bold text-slate-900 dark:text-white">Production-Ready Architecture</h3>
+          </div>
+          <p class="text-sm text-slate-600 dark:text-slate-400 leading-relaxed max-w-2xl">Django + PostgreSQL + Docker — built to scale from day one. Every project follows industry best practices for security, performance, and reliability.</p>
+          <div class="mt-4 flex flex-wrap gap-2">
+            <span class="px-3 py-1 text-xs font-medium bg-secondary/10 dark:bg-secondary/20 text-secondary rounded-full">Django</span>
+            <span class="px-3 py-1 text-xs font-medium bg-accent/10 dark:bg-accent/20 text-accent rounded-full">PostgreSQL</span>
+            <span class="px-3 py-1 text-xs font-medium bg-primary/10 dark:bg-primary/20 text-primary rounded-full">Docker</span>
+            <span class="px-3 py-1 text-xs font-medium bg-slate-100 dark:bg-slate-800 text-slate-600 dark:text-slate-400 rounded-full">HTMX</span>
+            <span class="px-3 py-1 text-xs font-medium bg-slate-100 dark:bg-slate-800 text-slate-600 dark:text-slate-400 rounded-full">Tailwind</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Tile 3: Design-Led -->
+      <div class="bento-tile reveal reveal-delay-2 relative overflow-hidden rounded-2xl border border-slate-200 dark:border-slate-800 bg-gradient-to-br from-accent/5 to-primary/5 dark:from-accent/10 dark:to-primary/5 p-8 group cursor-default">
+        <div class="relative h-full flex flex-col">
+          <div class="w-12 h-12 rounded-xl bg-accent/10 dark:bg-accent/20 flex items-center justify-center mb-4 group-hover:scale-110 group-hover:rotate-3 transition-all duration-500">
+            <svg class="w-6 h-6 text-accent" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M9.53 16.122a3 3 0 00-5.78 1.128 2.25 2.25 0 01-2.4 2.245 4.5 4.5 0 008.4-2.245c0-.399-.078-.78-.22-1.128zm0 0a15.998 15.998 0 003.388-1.62m-5.043-.025a15.994 15.994 0 011.622-3.395m3.42 3.42a15.995 15.995 0 004.764-4.648l3.876-5.814a1.151 1.151 0 00-1.597-1.597L14.146 6.32a15.996 15.996 0 00-4.649 4.763m3.42 3.42a6.776 6.776 0 00-3.42-3.42"/>
+            </svg>
+          </div>
+          <h3 class="text-xl font-bold text-slate-900 dark:text-white mb-3">Design-Led Approach</h3>
+          <p class="text-sm text-slate-600 dark:text-slate-400 leading-relaxed flex-1">Modern, responsive UIs with attention to every detail. I craft interfaces that are as beautiful as they are functional.</p>
+          <div class="mt-4 flex items-center text-xs font-medium text-accent">
+            <svg class="w-3.5 h-3.5 mr-1.5" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 16l4.586-4.586a2 2 0 012.828 0L16 16m-2-2l1.586-1.586a2 2 0 012.828 0L20 14m-6-6h.01M6 20h12a2 2 0 002-2V6a2 2 0 00-2-2H6a2 2 0 00-2 2v12a2 2 0 002 2z"/></svg>
+            Pixel-perfect execution
+          </div>
+        </div>
+      </div>
+
+      <!-- Tile 4: Results-Driven -->
+      <div class="bento-tile reveal reveal-delay-2 relative overflow-hidden rounded-2xl border border-slate-200 dark:border-slate-800 bg-gradient-to-br from-primary/5 to-accent/5 dark:from-primary/10 dark:to-accent/5 p-8 group cursor-default">
+        <div class="relative h-full flex flex-col">
+          <div class="w-12 h-12 rounded-xl bg-primary/10 dark:bg-primary/20 flex items-center justify-center mb-4 group-hover:scale-110 transition-all duration-500">
+            <svg class="w-6 h-6 text-primary" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M2.25 18L9 11.25l4.306 4.307a11.95 11.95 0 015.814-5.519l2.74-1.22m0 0l-5.94-2.28m5.94 2.28l-2.28 5.941"/>
+            </svg>
+          </div>
+          <h3 class="text-xl font-bold text-slate-900 dark:text-white mb-3">Results-Driven</h3>
+          <p class="text-sm text-slate-600 dark:text-slate-400 leading-relaxed flex-1">Measurable outcomes, on-time delivery, and exceeding expectations. Every project is a partnership focused on your success.</p>
+          <div class="mt-4 flex items-center text-xs font-medium text-primary">
+            <svg class="w-3.5 h-3.5 mr-1.5" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 7h8m0 0v8m0-8l-8 8-4-4-6 6"/></svg>
+            Measurable KPIs
+          </div>
+        </div>
+      </div>
+
+      <!-- Tile 5: Transparent Communication (full width) -->
+      <div class="bento-tile reveal reveal-delay-3 md:col-span-3 relative overflow-hidden rounded-2xl border border-slate-200 dark:border-slate-800 bg-gradient-to-r from-slate-50 to-white dark:from-slate-900 dark:to-slate-950 p-8 group cursor-default">
+        <div class="absolute inset-0 bg-gradient-to-r from-primary/[0.02] to-secondary/[0.02] opacity-0 group-hover:opacity-100 transition-opacity duration-500"></div>
+        <div class="relative flex flex-col md:flex-row md:items-center gap-6">
+          <div class="w-14 h-14 rounded-xl bg-gradient-to-br from-primary/10 to-secondary/10 dark:from-primary/20 dark:to-secondary/20 flex items-center justify-center flex-shrink-0 group-hover:scale-110 transition-transform duration-500">
+            <svg class="w-7 h-7 text-primary" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M8.625 12a.375.375 0 11-.75 0 .375.375 0 01.75 0zm0 0H8.25m4.125 0a.375.375 0 11-.75 0 .375.375 0 01.75 0zm0 0H12m4.125 0a.375.375 0 11-.75 0 .375.375 0 01.75 0zm0 0h-.375M21 12c0 4.556-4.03 8.25-9 8.25a9.764 9.764 0 01-2.555-.337A5.972 5.972 0 015.41 20.97a5.969 5.969 0 01-.474-.065 4.48 4.48 0 00.978-2.025c.09-.457-.133-.901-.467-1.226C3.93 16.178 3 14.189 3 12c0-4.556 4.03-8.25 9-8.25s9 3.694 9 8.25z"/>
+            </svg>
+          </div>
+          <div>
+            <h3 class="text-xl font-bold text-slate-900 dark:text-white mb-2">Transparent Communication</h3>
+            <p class="text-sm text-slate-600 dark:text-slate-400 leading-relaxed">Weekly updates, live demos, and full visibility into progress. You'll never wonder where your project stands — I believe in radical transparency.</p>
+          </div>
+          <div class="md:ml-auto flex flex-wrap gap-3 flex-shrink-0">
+            <span class="px-4 py-2 text-xs font-medium bg-primary/10 dark:bg-primary/20 text-primary rounded-lg flex items-center gap-1.5">
+              <svg class="w-3.5 h-3.5" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>
+              Weekly updates
+            </span>
+            <span class="px-4 py-2 text-xs font-medium bg-secondary/10 dark:bg-secondary/20 text-secondary rounded-lg flex items-center gap-1.5">
+              <svg class="w-3.5 h-3.5" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 10l4.553-2.276A1 1 0 0121 8.618v6.764a1 1 0 01-1.447.894L15 14M5 18h8a2 2 0 002-2V8a2 2 0 00-2-2H5a2 2 0 00-2 2v8a2 2 0 002 2z"/></svg>
+              Live demos
+            </span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Tile 6: Long-Term Maintainability (spans 2 cols) -->
+      <div class="bento-tile reveal reveal-delay-3 md:col-span-2 relative overflow-hidden rounded-2xl border border-slate-200 dark:border-slate-800 bg-gradient-to-br from-secondary/5 to-primary/5 dark:from-secondary/10 dark:to-primary/5 p-8 group cursor-default">
+        <div class="relative h-full flex flex-col md:flex-row md:items-center gap-6">
+          <div class="w-14 h-14 rounded-xl bg-gradient-to-br from-secondary/10 to-primary/10 dark:from-secondary/20 dark:to-primary/20 flex items-center justify-center flex-shrink-0 group-hover:scale-110 transition-transform duration-500">
+            <svg class="w-7 h-7 text-secondary" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M9 12.75L11.25 15 15 9.75m-3-7.036A11.959 11.959 0 013.598 6 11.99 11.99 0 003 9.749c0 5.592 3.824 10.29 9 11.623 5.176-1.332 9-6.03 9-11.622 0-1.31-.21-2.571-.598-3.751h-.152c-3.196 0-6.1-1.248-8.25-3.285z"/>
+            </svg>
+          </div>
+          <div>
+            <h3 class="text-xl font-bold text-slate-900 dark:text-white mb-2">Long-Term Maintainability</h3>
+            <p class="text-sm text-slate-600 dark:text-slate-400 leading-relaxed">Clean code, thorough tests, and documentation you can actually use. I build systems that are easy to maintain, extend, and hand off.</p>
+          </div>
+        </div>
+        <div class="relative mt-6 flex flex-wrap gap-2">
+          <span class="px-3 py-1 text-xs font-medium bg-emerald-100 dark:bg-emerald-900/30 text-emerald-700 dark:text-emerald-400 rounded-full">Test coverage</span>
+          <span class="px-3 py-1 text-xs font-medium bg-blue-100 dark:bg-blue-900/30 text-blue-700 dark:text-blue-400 rounded-full">Type hints</span>
+          <span class="px-3 py-1 text-xs font-medium bg-amber-100 dark:bg-amber-900/30 text-amber-700 dark:text-amber-400 rounded-full">Documentation</span>
+          <span class="px-3 py-1 text-xs font-medium bg-purple-100 dark:bg-purple-900/30 text-purple-700 dark:text-purple-400 rounded-full">CI/CD</span>
+          <span class="px-3 py-1 text-xs font-medium bg-rose-100 dark:bg-rose-900/30 text-rose-700 dark:text-rose-400 rounded-full">Code review</span>
+        </div>
+      </div>
+
+      <!-- Tile 7: Quick stat / CTA tile -->
+      <div class="bento-tile reveal reveal-delay-3 relative overflow-hidden rounded-2xl border border-slate-200 dark:border-slate-800 bg-gradient-to-br from-accent/10 to-primary/10 dark:from-accent/20 dark:to-primary/10 p-8 group cursor-default">
+        <div class="relative h-full flex flex-col items-center justify-center text-center">
+          <div class="text-4xl font-bold bg-gradient-to-r from-primary to-secondary bg-clip-text text-transparent">100%</div>
+          <div class="mt-1 text-sm font-medium text-slate-600 dark:text-slate-400">Client Satisfaction</div>
+          <div class="mt-3 flex items-center gap-1">
+            <svg class="w-4 h-4 text-amber-400" fill="currentColor" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
+            <svg class="w-4 h-4 text-amber-400" fill="currentColor" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
+            <svg class="w-4 h-4 text-amber-400" fill="currentColor" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
+            <svg class="w-4 h-4 text-amber-400" fill="currentColor" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
+            <svg class="w-4 h-4 text-amber-400" fill="currentColor" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
+          </div>
+          <div class="mt-3">
+            {% include 'partials/button.html' with url="/contact/" text="Start a Project" variant="primary" size="sm" extra_class="" %}
+          </div>
+        </div>
+      </div>
     </div>
+  </div>
+</section>
+
+<!-- How It Works Section -->
+<section id="process" class="py-24 bg-slate-50 dark:bg-slate-900/50">
+  <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+    {% include 'partials/section_header.html' with badge="Process" title="How It Works" subtitle="A streamlined approach to delivering your project — from idea to launch." %}
+
+    <div class="grid grid-cols-1 md:grid-cols-3 gap-12 md:gap-8 mt-16">
+      <!-- Step 1 -->
+      <div class="process-step reveal reveal-delay-1 relative flex flex-col items-center text-center group">
+        <div class="relative">
+          <div class="step-number w-20 h-20 rounded-2xl bg-primary/10 dark:bg-primary/20 flex items-center justify-center mb-6 group-hover:scale-110 group-hover:shadow-lg group-hover:shadow-primary/20 transition-all duration-500">
+            <span class="text-3xl font-bold text-primary">01</span>
+          </div>
+          <!-- Connector line -->
+          <div class="hidden md:block absolute top-10 left-[calc(100%+1.5rem)] w-[calc(100%-3rem)] h-0.5">
+            <div class="h-full w-0 bg-gradient-to-r from-primary to-secondary group-hover:w-full transition-all duration-1000 ease-out"></div>
+          </div>
+        </div>
+        <h3 class="text-2xl font-bold text-slate-900 dark:text-white mb-3">Discovery</h3>
+        <p class="text-sm text-slate-600 dark:text-slate-400 leading-relaxed max-w-xs">We discuss your needs, goals, and vision. I create a clear roadmap and timeline tailored to your project.</p>
+        <div class="mt-4 flex items-center text-xs text-primary font-medium">
+          <span>1. Research</span>
+          <svg class="w-3 h-3 mx-2" fill="currentColor" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/></svg>
+          <span>2. Planning</span>
+        </div>
+      </div>
+
+      <!-- Step 2 -->
+      <div class="process-step reveal reveal-delay-2 relative flex flex-col items-center text-center group">
+        <div class="relative">
+          <div class="step-number w-20 h-20 rounded-2xl bg-secondary/10 dark:bg-secondary/20 flex items-center justify-center mb-6 group-hover:scale-110 group-hover:shadow-lg group-hover:shadow-secondary/20 transition-all duration-500">
+            <span class="text-3xl font-bold text-secondary">02</span>
+          </div>
+          <div class="hidden md:block absolute top-10 left-[calc(100%+1.5rem)] w-[calc(100%-3rem)] h-0.5">
+            <div class="h-full w-0 bg-gradient-to-r from-secondary to-accent group-hover:w-full transition-all duration-1000 ease-out delay-200"></div>
+          </div>
+        </div>
+        <h3 class="text-2xl font-bold text-slate-900 dark:text-white mb-3">Build</h3>
+        <p class="text-sm text-slate-600 dark:text-slate-400 leading-relaxed max-w-xs">AI-accelerated development with regular updates and live demos. You see progress every step of the way.</p>
+        <div class="mt-4 flex items-center text-xs text-secondary font-medium">
+          <span>1. Develop</span>
+          <svg class="w-3 h-3 mx-2" fill="currentColor" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/></svg>
+          <span>2. Review</span>
+        </div>
+      </div>
+
+      <!-- Step 3 -->
+      <div class="process-step reveal reveal-delay-3 relative flex flex-col items-center text-center group">
+        <div class="relative">
+          <div class="step-number w-20 h-20 rounded-2xl bg-accent/10 dark:bg-accent/20 flex items-center justify-center mb-6 group-hover:scale-110 group-hover:shadow-lg group-hover:shadow-accent/20 transition-all duration-500">
+            <span class="text-3xl font-bold text-accent">03</span>
+          </div>
+        </div>
+        <h3 class="text-2xl font-bold text-slate-900 dark:text-white mb-3">Launch</h3>
+        <p class="text-sm text-slate-600 dark:text-slate-400 leading-relaxed max-w-xs">Ship with confidence. I handle deployment, testing, and monitoring — plus <strong>1 month of post-deployment support</strong> included.</p>
+        <div class="mt-4 flex items-center text-xs text-accent font-medium">
+          <span>1. Test</span>
+          <svg class="w-3 h-3 mx-2" fill="currentColor" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/></svg>
+          <span>2. Deploy</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Featured Projects Section -->
+<section class="py-24 bg-white dark:bg-slate-950">
+  <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+    {% include 'partials/section_header.html' with badge="Portfolio" title="Featured Projects" subtitle="A selection of projects I've delivered. Each one built with care, precision, and a focus on results." %}
+
+    {% if featured_projects %}
+      <div class="mt-16 grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+        {% for project in featured_projects %}
+          <a href="{% url 'project_detail' project.slug %}" class="group bg-white dark:bg-slate-900 rounded-2xl border border-slate-200 dark:border-slate-800 overflow-hidden hover:shadow-lg hover:shadow-primary/5 dark:hover:shadow-primary/10 hover:border-primary/30 dark:hover:border-primary/40 transition-all duration-300 reveal">
+            <!-- Thumbnail -->
+            <div class="overflow-hidden">
+              {% if project.thumbnail %}
+                <img src="{{ project.thumbnail.url }}" alt="{{ project.title }}" class="w-full h-52 object-cover group-hover:scale-105 transition-transform duration-500">
+              {% else %}
+                <div class="w-full h-52 bg-gradient-to-br from-primary/5 via-secondary/5 to-accent/5 dark:from-primary/10 dark:via-secondary/10 dark:to-accent/10 flex items-center justify-center">
+                  <svg class="w-12 h-12 text-slate-300 dark:text-slate-700" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M2.25 15.75l5.159-5.159a2.25 2.25 0 013.182 0l5.159 5.159m-1.5-1.5l1.409-1.41a2.25 2.25 0 013.182 0l2.909 2.91m-18 3.75h16.5a1.5 1.5 0 001.5-1.5V6a1.5 1.5 0 00-1.5-1.5H3.75A1.5 1.5 0 002.25 6v12a1.5 1.5 0 001.5 1.5zm10.5-11.25h.008v.008h-.008V8.25zm.375 0a.375.375 0 11-.75 0 .375.375 0 01.75 0z"/>
+                  </svg>
+                </div>
+              {% endif %}
+            </div>
+            <!-- Card Body -->
+            <div class="p-6">
+              <div class="flex items-center gap-2 mb-2">
+                <h3 class="text-lg font-semibold text-slate-900 dark:text-white group-hover:text-primary transition-colors">{{ project.title }}</h3>
+                {% if project.ai_assisted %}
+                  <span class="px-2 py-0.5 text-xs font-medium bg-primary/10 dark:bg-primary/20 text-primary rounded-full flex-shrink-0">AI</span>
+                {% endif %}
+              </div>
+              <p class="text-sm text-slate-600 dark:text-slate-400 leading-relaxed mb-4">{{ project.short_description }}</p>
+              {% if project.technologies.all %}
+                <div class="flex flex-wrap gap-1.5">
+                  {% for tech in project.technologies.all|slice:":4" %}
+                    <span class="px-2.5 py-1 text-xs font-medium bg-slate-100 dark:bg-slate-800 text-slate-600 dark:text-slate-400 rounded-full">{{ tech.name }}</span>
+                  {% endfor %}
+                  {% if project.technologies.count > 4 %}
+                    <span class="px-2.5 py-1 text-xs font-medium text-slate-400">+{{ project.technologies.count|add:"-4" }}</span>
+                  {% endif %}
+                </div>
+              {% endif %}
+            </div>
+          </a>
+        {% endfor %}
+      </div>
+      <div class="mt-12 text-center reveal">
+        {% include 'partials/button.html' with url="/projects/" text="View All Projects" variant="primary" size="lg" %}
+      </div>
+    {% else %}
+      <div class="mt-16 text-center py-16 reveal">
+        <svg class="w-16 h-16 mx-auto text-slate-300 dark:text-slate-700 mb-4" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+          <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M19.5 14.25v-2.625a3.375 3.375 0 00-3.375-3.375h-1.5A1.125 1.125 0 0113.5 7.125v-1.5a3.375 3.375 0 00-3.375-3.375H8.25m0 12.75h7.5m-7.5 3H12M10.5 2.25H5.625c-.621 0-1.125.504-1.125 1.125v17.25c0 .621.504 1.125 1.125 1.125h12.75c.621 0 1.125-.504 1.125-1.125V11.25a9 9 0 00-9-9z"/>
+        </svg>
+        <p class="text-slate-500 dark:text-slate-400 text-lg">Projects coming soon. Check back to see what I've been building.</p>
+      </div>
+    {% endif %}
+  </div>
+</section>
+
+<!-- Testimonials Section -->
+<section class="py-24 bg-slate-50 dark:bg-slate-900/50">
+  <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+    {% include 'partials/section_header.html' with badge="Testimonials" title="What Clients Say" subtitle="Don't take my word for it — here's what it's like working together." %}
+
+    {% if testimonials %}
+      <div class="mt-16 grid grid-cols-1 md:grid-cols-3 gap-8">
+        {% for testimonial in testimonials %}
+          <div class="bg-white dark:bg-slate-900 rounded-2xl border border-slate-200 dark:border-slate-800 p-8 hover:shadow-lg hover:shadow-primary/5 dark:hover:shadow-primary/10 hover:border-primary/30 dark:hover:border-primary/40 transition-all duration-300 reveal">
+            <!-- Stars -->
+            <div class="flex items-center gap-0.5 mb-4">
+              {% for i in "12345"|make_list %}
+                {% if forloop.counter <= testimonial.rating %}
+                  <svg class="w-5 h-5 text-amber-400" fill="currentColor" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
+                {% else %}
+                  <svg class="w-5 h-5 text-slate-200 dark:text-slate-700" fill="currentColor" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
+                {% endif %}
+              {% endfor %}
+            </div>
+            <!-- Content -->
+            <blockquote class="text-sm text-slate-600 dark:text-slate-400 leading-relaxed mb-6">
+              "{{ testimonial.content }}"
+            </blockquote>
+            <!-- Author -->
+            <div class="flex items-center gap-3">
+              {% if testimonial.avatar %}
+                <img src="{{ testimonial.avatar.url }}" alt="{{ testimonial.name }}" class="w-10 h-10 rounded-full object-cover">
+              {% else %}
+                <div class="w-10 h-10 rounded-full bg-gradient-to-br from-primary/20 to-secondary/20 dark:from-primary/30 dark:to-secondary/30 flex items-center justify-center text-sm font-semibold text-primary dark:text-primary">
+                  {{ testimonial.name|first }}
+                </div>
+              {% endif %}
+              <div>
+                <div class="text-sm font-semibold text-slate-900 dark:text-white">{{ testimonial.name }}</div>
+                <div class="text-xs text-slate-500 dark:text-slate-400">{{ testimonial.title }}{% if testimonial.company %}, {{ testimonial.company }}{% endif %}</div>
+              </div>
+            </div>
+          </div>
+        {% endfor %}
+      </div>
+    {% else %}
+      <div class="mt-16 text-center py-16 reveal">
+        <svg class="w-16 h-16 mx-auto text-slate-300 dark:text-slate-700 mb-4" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+          <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M8 12h.01M12 12h.01M16 12h.01M21 12c0 4.418-4.03 8-9 8a9.863 9.863 0 01-4.255-.949L3 20l1.395-3.72C3.512 15.042 3 13.574 3 12c0-4.418 4.03-8 9-8s9 3.582 9 8z"/>
+        </svg>
+        <p class="text-slate-500 dark:text-slate-400 text-lg">Testimonials coming soon.</p>
+      </div>
+    {% endif %}
+  </div>
+</section>
+
+<!-- Recent Blog Posts Section -->
+<section class="py-24 bg-white dark:bg-slate-950">
+  <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+    {% include 'partials/section_header.html' with badge="Blog" title="Latest Articles" subtitle="Thoughts on development, AI, and building better software." %}
+
+    {% if recent_posts %}
+      <div class="mt-16 grid grid-cols-1 md:grid-cols-3 gap-8">
+        {% for post in recent_posts %}
+          <article class="group bg-white dark:bg-slate-900 rounded-2xl border border-slate-200 dark:border-slate-800 overflow-hidden hover:shadow-lg hover:shadow-primary/5 dark:hover:shadow-primary/10 hover:border-primary/30 dark:hover:border-primary/40 transition-all duration-300 reveal">
+            {% if post.cover_image %}
+              <a href="{% url 'blog_detail' post.slug %}" class="block overflow-hidden">
+                <img src="{{ post.cover_image.url }}" alt="{{ post.title }}" class="w-full h-48 object-cover group-hover:scale-105 transition-transform duration-500">
+              </a>
+            {% else %}
+              <a href="{% url 'blog_detail' post.slug %}" class="block overflow-hidden">
+                <div class="w-full h-48 bg-gradient-to-br from-primary/5 via-secondary/5 to-accent/5 dark:from-primary/10 dark:via-secondary/10 dark:to-accent/10 flex items-center justify-center">
+                  <svg class="w-10 h-10 text-slate-300 dark:text-slate-700" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M16.862 4.487l1.687-1.688a1.875 1.875 0 112.652 2.652L6.832 19.82a4.5 4.5 0 01-1.897 1.13l-2.685.8.8-2.685a4.5 4.5 0 011.13-1.897L16.863 4.487zm0 0L19.5 7.125"/>
+                  </svg>
+                </div>
+              </a>
+            {% endif %}
+            <div class="p-6">
+              {% if post.tag_list %}
+                <div class="flex flex-wrap gap-2 mb-3">
+                  {% for tag in post.tag_list|slice:":2" %}
+                    <span class="px-2 py-0.5 text-xs font-medium bg-slate-100 dark:bg-slate-800 text-slate-600 dark:text-slate-400 rounded-full">{{ tag }}</span>
+                  {% endfor %}
+                </div>
+              {% endif %}
+              <h3 class="text-lg font-semibold text-slate-900 dark:text-white mb-2 group-hover:text-primary transition-colors">
+                <a href="{% url 'blog_detail' post.slug %}">{{ post.title }}</a>
+              </h3>
+              <p class="text-sm text-slate-600 dark:text-slate-400 leading-relaxed mb-4">{{ post.excerpt|default:post.content|truncatewords:25 }}</p>
+              <div class="flex items-center justify-between text-xs text-slate-500 dark:text-slate-500">
+                <span>{{ post.published_at|date:"M j, Y" }}</span>
+                <span class="flex items-center gap-1">
+                  <svg class="w-3.5 h-3.5" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 6v6l4 2"/>
+                  </svg>
+                  {{ post.reading_time }} min read
+                </span>
+              </div>
+            </div>
+          </article>
+        {% endfor %}
+      </div>
+      <div class="mt-12 text-center reveal">
+        {% include 'partials/button.html' with url="/blog/" text="Read All Articles" variant="secondary" size="lg" %}
+      </div>
+    {% else %}
+      <div class="mt-16 text-center py-16 reveal">
+        <svg class="w-16 h-16 mx-auto text-slate-300 dark:text-slate-700 mb-4" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+          <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M12 6.042A8.967 8.967 0 006 3.75c-1.052 0-2.062.18-3 .512v14.25A8.987 8.987 0 016 18c2.305 0 4.408.867 6 2.292m0-14.25a8.966 8.966 0 016-2.292c1.052 0 2.062.18 3 .512v14.25A8.987 8.987 0 0018 18a8.967 8.967 0 00-6 2.292m0-14.25v14.25"/>
+        </svg>
+        <p class="text-slate-500 dark:text-slate-400 text-lg">Articles coming soon. Stay tuned for insights and tutorials.</p>
+      </div>
+    {% endif %}
+  </div>
 </section>
 {% endblock %}

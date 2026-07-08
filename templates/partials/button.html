@@ -1,1 +1,20 @@
-{% if variant == "primary" %}<a href="{{ url }}" class="inline-flex items-center px-6 py-3 bg-gradient-to-r from-primary-600 to-accent-600 text-white font-semibold rounded-lg hover:shadow-lg hover:scale-105 transition-all duration-200">{{ text }}{% if icon_right %}<svg class="w-5 h-5 ml-2" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"></path></svg>{% endif %}</a>{% elif variant == "secondary" %}<a href="{{ url }}" class="inline-flex items-center px-6 py-3 bg-white dark:bg-slate-800 text-slate-900 dark:text-slate-100 font-semibold rounded-lg border-2 border-slate-300 dark:border-slate-600 hover:border-primary-600 dark:hover:border-primary-400 hover:scale-105 transition-all duration-200">{{ text }}{% if icon_right %}<svg class="w-5 h-5 ml-2" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"></path></svg>{% endif %}</a>{% else %}<a href="{{ url }}" class="inline-flex items-center px-6 py-3 text-slate-600 dark:text-slate-400 font-semibold hover:text-primary-600 dark:hover:text-primary-400 transition-colors">{{ text }}{% if icon_right %}<svg class="w-5 h-5 ml-2" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"></path></svg>{% endif %}</a>{% endif %}
+<a href="{{ url }}"
+   class="inline-flex items-center justify-center px-6 py-3 rounded-xl text-sm font-semibold transition-all duration-200
+          {% if variant == 'primary' %}
+            bg-primary text-white hover:bg-primary-dark shadow-md hover:shadow-lg hover:shadow-primary/25 active:scale-[0.97]
+          {% elif variant == 'secondary' %}
+            bg-slate-100 dark:bg-slate-800 text-slate-900 dark:text-white hover:bg-slate-200 dark:hover:bg-slate-700 active:scale-[0.97]
+          {% elif variant == 'outline' %}
+            border-2 border-primary text-primary hover:bg-primary hover:text-white active:scale-[0.97]
+          {% elif variant == 'ghost' %}
+            text-slate-600 dark:text-slate-400 hover:text-primary dark:hover:text-primary hover:bg-primary/5 dark:hover:bg-primary/10 active:scale-[0.97]
+          {% else %}
+            bg-primary text-white hover:bg-primary-dark shadow-md hover:shadow-lg active:scale-[0.97]
+          {% endif %}
+          {% if size == 'sm' %}px-4 py-2 text-xs{% elif size == 'lg' %}px-8 py-4 text-base{% endif %}
+          {{ extra_class }}">
+  {{ text }}
+  {% if icon %}
+  <span class="ml-2">{{ icon }}</span>
+  {% endif %}
+</a>

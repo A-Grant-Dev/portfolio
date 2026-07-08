@@ -1,0 +1,311 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Dax Salvator — CV</title>
+  <style>
+    @page {
+      size: A4;
+      margin: 1.5cm;
+    }
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body {
+      font-family: 'Helvetica', 'Arial', sans-serif;
+      font-size: 10pt;
+      line-height: 1.5;
+      color: #1e293b;
+    }
+    h1 {
+      font-size: 22pt;
+      font-weight: 800;
+      color: #0f172a;
+      margin-bottom: 2pt;
+    }
+    h2 {
+      font-size: 13pt;
+      font-weight: 700;
+      color: #0f172a;
+      border-bottom: 2px solid #3b82f6;
+      padding-bottom: 4pt;
+      margin-top: 16pt;
+      margin-bottom: 10pt;
+    }
+    h3 {
+      font-size: 11pt;
+      font-weight: 700;
+      color: #0f172a;
+      margin-bottom: 2pt;
+    }
+    .subtitle {
+      color: #64748b;
+      font-size: 10pt;
+      margin-bottom: 4pt;
+    }
+    .date-badge {
+      color: #3b82f6;
+      font-weight: 600;
+      font-size: 9pt;
+    }
+    p { margin-bottom: 6pt; color: #334155; font-size: 9.5pt; }
+    .section { margin-bottom: 14pt; }
+    .experience-item {
+      margin-bottom: 12pt;
+      padding-left: 12pt;
+      border-left: 2px solid #3b82f6;
+    }
+    .experience-item .header {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+    }
+    .experience-item .company {
+      color: #64748b;
+      font-size: 9pt;
+      margin-bottom: 4pt;
+    }
+    ul { margin: 4pt 0 6pt 16pt; }
+    li { font-size: 9pt; color: #334155; margin-bottom: 2pt; }
+    .skills-grid {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 4pt;
+      margin-top: 6pt;
+    }
+    .skill-tag {
+      background: #f1f5f9;
+      color: #334155;
+      padding: 2pt 8pt;
+      border-radius: 3pt;
+      font-size: 8.5pt;
+      font-weight: 500;
+    }
+    .contact-row {
+      display: flex;
+      gap: 20pt;
+      margin-top: 6pt;
+      font-size: 9pt;
+      color: #64748b;
+    }
+    .two-col {
+      display: flex;
+      gap: 20pt;
+    }
+    .col-main { flex: 2; }
+    .col-side { flex: 1; }
+    .lang-item { margin-bottom: 4pt; }
+    .lang-item .lang-name { font-weight: 600; font-size: 9.5pt; }
+    .lang-item .lang-level { color: #64748b; font-size: 8.5pt; }
+    .tag-group-title {
+      font-size: 8.5pt;
+      font-weight: 600;
+      color: #64748b;
+      text-transform: uppercase;
+      letter-spacing: 0.5pt;
+      margin-top: 8pt;
+      margin-bottom: 4pt;
+    }
+    .skill-category { margin-bottom: 10pt; }
+    .header-row {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+    }
+    .header-left { flex: 1; }
+    .header-right {
+      text-align: right;
+      font-size: 8.5pt;
+      color: #64748b;
+      line-height: 1.6;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Header -->
+  <div class="header-row">
+    <div class="header-left">
+      <h1>Dax Salvator</h1>
+      <div class="subtitle">AI-Assisted Full-Stack Developer</div>
+    </div>
+    <div class="header-right">
+      daxsalvator@gmail.com<br>
+      South Africa
+    </div>
+  </div>
+
+  <div class="contact-row">
+    <span>9+ Years Experience</span>
+    <span>English &amp; Afrikaans (fluent)</span>
+    <span>Available for freelance</span>
+  </div>
+
+  <!-- Professional Summary -->
+  <h2>Professional Summary</h2>
+  <p>
+    Self-taught Full-Stack Developer with over a decade of hands-on experience building modern web applications, APIs, and interactive frontends. Adept at both backend and frontend development using Django, Laravel, Vue.js, React, and Angular, with a strong foundation in server infrastructure, networking, and electronics. Passionate about AI-accelerated workflows to deliver production-ready code faster without sacrificing quality.
+  </p>
+
+  <!-- Experience -->
+  <h2>Experience</h2>
+
+  <div class="experience-item">
+    <div class="header">
+      <h3>Freelance Full-Stack Developer</h3>
+      <span class="date-badge">2025 — Present</span>
+    </div>
+    <div class="company">Self-Employed</div>
+    <p>Independent full-stack developer delivering modern web applications, APIs, and interactive frontends for clients. Specialising in Django, Laravel, Vue, React, and AI-accelerated development workflows. Manage the full project lifecycle — from requirements gathering and architecture through development, testing, deployment, and post-launch support.</p>
+    <div class="skills-grid" style="margin-top:6pt;">
+      <span class="skill-tag">Django</span>
+      <span class="skill-tag">Laravel</span>
+      <span class="skill-tag">Vue.js</span>
+      <span class="skill-tag">React</span>
+      <span class="skill-tag">HTMX</span>
+      <span class="skill-tag">AI-Assisted Dev</span>
+      <span class="skill-tag">PostgreSQL</span>
+      <span class="skill-tag">Docker</span>
+    </div>
+  </div>
+
+  <div class="experience-item">
+    <div class="header">
+      <h3>Web &amp; Mobile App Developer</h3>
+      <span class="date-badge">2021 — 2025</span>
+    </div>
+    <div class="company">Wowfingers — Cape Town</div>
+    <p>Full-stack development primarily with Laravel, alongside WordPress, Drupal, and CakePHP projects. Built interactive frontends with Vue.js, React, and Angular. Managed APIs and both local and remote MySQL databases.</p>
+    <div class="skills-grid">
+      <span class="skill-tag">Laravel</span>
+      <span class="skill-tag">Vue.js</span>
+      <span class="skill-tag">React</span>
+      <span class="skill-tag">Angular</span>
+      <span class="skill-tag">MySQL</span>
+      <span class="skill-tag">WordPress</span>
+      <span class="skill-tag">Drupal</span>
+      <span class="skill-tag">CakePHP</span>
+    </div>
+    <p style="margin-top:4pt;font-weight:600;font-size:9pt;">Notable projects:</p>
+    <ul>
+      <li>Mobile data management &amp; monitoring dashboard for eNetworks</li>
+      <li>Support &amp; branch management dashboard for Mr Price</li>
+      <li>Internal task &amp; project management application</li>
+      <li>eCommerce development for Art Gazette (offshore)</li>
+      <li>Retirement application (CRFund)</li>
+      <li>eCommerce site for Standard Bank</li>
+    </ul>
+  </div>
+
+  <div class="experience-item">
+    <div class="header">
+      <h3>Web Developer</h3>
+      <span class="date-badge">2020 — 2021</span>
+    </div>
+    <div class="company">Creative8 — Cape Town</div>
+    <p>Built and maintained websites using CakePHP, Laravel, and WordPress. Provided ongoing client support and contributed to several large-scale projects, including one built from the ground up.</p>
+    <div class="skills-grid">
+      <span class="skill-tag">CakePHP</span>
+      <span class="skill-tag">Laravel</span>
+      <span class="skill-tag">WordPress</span>
+    </div>
+  </div>
+
+  <div class="experience-item">
+    <div class="header">
+      <h3>Servers &amp; Networking Technician</h3>
+      <span class="date-badge">2019 — 2020</span>
+    </div>
+    <div class="company">Resilient Servers and Networking — East London</div>
+    <p>Installed and configured servers, switches, wifi access points, and structured cabling. Configured routers and switches and deployed Fortinet firewalls for network security.</p>
+  </div>
+
+  <div class="experience-item">
+    <div class="header">
+      <h3>Web Development Intern</h3>
+      <span class="date-badge">2016 — 2017</span>
+    </div>
+    <div class="company">Tom Cat Creation — Hermanus</div>
+    <p>Learned backend development with PHP and CakePHP while helping build features for client websites.</p>
+  </div>
+
+  <div class="experience-item">
+    <div class="header">
+      <h3>Web Development Intern</h3>
+      <span class="date-badge">2015</span>
+    </div>
+    <div class="company">Maxitech — Hermanus</div>
+    <p>Learned web development fundamentals alongside wifi installation and network setup at a hosting and development company.</p>
+  </div>
+
+  <!-- Skills -->
+  <h2>Skills</h2>
+  <div class="two-col">
+    <div class="col-main">
+      <div class="skill-category">
+        <div class="tag-group-title">Backend</div>
+        <div class="skills-grid">
+          <span class="skill-tag">Django</span>
+          <span class="skill-tag">Laravel</span>
+          <span class="skill-tag">CakePHP</span>
+          <span class="skill-tag">WordPress</span>
+          <span class="skill-tag">PHP</span>
+          <span class="skill-tag">Python</span>
+          <span class="skill-tag">REST APIs</span>
+        </div>
+      </div>
+      <div class="skill-category">
+        <div class="tag-group-title">Frontend</div>
+        <div class="skills-grid">
+          <span class="skill-tag">Vue.js</span>
+          <span class="skill-tag">React</span>
+          <span class="skill-tag">Angular</span>
+          <span class="skill-tag">HTMX</span>
+          <span class="skill-tag">Alpine.js</span>
+          <span class="skill-tag">Tailwind CSS</span>
+          <span class="skill-tag">JavaScript</span>
+        </div>
+      </div>
+    </div>
+    <div class="col-side">
+      <div class="skill-category">
+        <div class="tag-group-title">Databases &amp; DevOps</div>
+        <div class="skills-grid">
+          <span class="skill-tag">MySQL</span>
+          <span class="skill-tag">PostgreSQL</span>
+          <span class="skill-tag">Docker</span>
+          <span class="skill-tag">Linux</span>
+          <span class="skill-tag">CI/CD</span>
+        </div>
+      </div>
+      <div class="skill-category">
+        <div class="tag-group-title">Other</div>
+        <div class="skills-grid">
+          <span class="skill-tag">Electronics</span>
+          <span class="skill-tag">Arduino</span>
+          <span class="skill-tag">Networking</span>
+          <span class="skill-tag">PC Hardware</span>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Education & Languages -->
+  <h2>Education &amp; Languages</h2>
+  <div class="two-col">
+    <div class="col-main">
+      <h3 style="font-size:10pt;">Self-Taught Developer</h3>
+      <p style="margin:0;">Homeschooled and self-taught since 2012. Started with Scratch and HTML/CSS, progressed through Python, PHP, and full-stack frameworks. Continuously learning and adapting.</p>
+    </div>
+    <div class="col-side">
+      <div class="lang-item">
+        <div class="lang-name">English</div>
+        <div class="lang-level">Highly proficient (spoken &amp; written)</div>
+      </div>
+      <div class="lang-item" style="margin-top:6pt;">
+        <div class="lang-name">Afrikaans</div>
+        <div class="lang-level">Highly proficient (spoken &amp; written)</div>
+      </div>
+    </div>
+  </div>
+
+</body>
+</html>

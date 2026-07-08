@@ -1,0 +1,398 @@
+/* ============================================
+   Dax Salvator — Custom Admin Theme
+   ============================================ */
+
+:root {
+  --brand-primary: #3b82f6;
+  --brand-primary-dark: #2563eb;
+  --brand-secondary: #8b5cf6;
+  --brand-accent: #06b6d4;
+  --brand-bg: #f8fafc;
+  --brand-surface: #ffffff;
+  --brand-text: #0f172a;
+  --brand-text-secondary: #64748b;
+  --brand-border: #e2e8f0;
+  --brand-danger: #ef4444;
+  --brand-success: #22c55e;
+}
+
+/* Login Page */
+body.login {
+  background: linear-gradient(135deg, var(--brand-bg) 0%, #eef2ff 100%);
+}
+
+.login #header {
+  background: linear-gradient(135deg, var(--brand-primary), var(--brand-secondary));
+  padding: 1.5rem;
+  border-radius: 0.75rem 0.75rem 0 0;
+}
+
+.login #header h1 {
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+  font-weight: 700;
+  font-size: 1.25rem;
+}
+
+.login #content-main {
+  background: var(--brand-surface);
+  border-radius: 0.75rem;
+  box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.05), 0 10px 15px -3px rgba(0, 0, 0, 0.05);
+  overflow: hidden;
+}
+
+.login .form-row {
+  padding: 0.75rem 1.5rem;
+}
+
+.login .submit-row {
+  padding: 1.5rem;
+}
+
+.login input[type="text"],
+.login input[type="password"] {
+  border-radius: 0.5rem;
+  border: 1px solid var(--brand-border);
+  padding: 0.625rem 0.875rem;
+  font-size: 0.875rem;
+  width: 100%;
+  transition: border-color 0.15s ease, box-shadow 0.15s ease;
+}
+
+.login input[type="text"]:focus,
+.login input[type="password"]:focus {
+  border-color: var(--brand-primary);
+  box-shadow: 0 0 0 3px rgba(59, 130, 246, 0.1);
+  outline: none;
+}
+
+.login input[type="submit"] {
+  background: var(--brand-primary);
+  border: none;
+  border-radius: 0.5rem;
+  padding: 0.75rem 1.5rem;
+  font-weight: 600;
+  width: 100%;
+  transition: background-color 0.15s ease;
+}
+
+.login input[type="submit"]:hover {
+  background: var(--brand-primary-dark);
+}
+
+/* Header / Navigation */
+#header {
+  background: linear-gradient(135deg, #0f172a 0%, #1e293b 100%);
+  color: white;
+  height: auto;
+  padding: 0.75rem 2rem;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+}
+
+#branding h1 {
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+  font-weight: 700;
+  color: white;
+}
+
+#branding h1 a {
+  color: white;
+  text-decoration: none;
+}
+
+#branding h1 a:hover {
+  color: var(--brand-accent);
+}
+
+#user-tools {
+  font-size: 0.8125rem;
+}
+
+#user-tools a {
+  color: rgba(255, 255, 255, 0.75);
+  transition: color 0.15s ease;
+}
+
+#user-tools a:hover {
+  color: white;
+}
+
+/* Module / Card styling */
+.module {
+  background: var(--brand-surface);
+  border-radius: 0.75rem;
+  border: 1px solid var(--brand-border);
+  box-shadow: 0 1px 2px rgba(0, 0, 0, 0.03);
+  margin-bottom: 1.5rem;
+  overflow: hidden;
+}
+
+.module h2,
+.module caption {
+  background: linear-gradient(135deg, var(--brand-primary), var(--brand-secondary));
+  color: white;
+  font-size: 0.8125rem;
+  font-weight: 600;
+  padding: 0.75rem 1rem;
+  text-transform: uppercase;
+  letter-spacing: 0.025em;
+}
+
+.module caption a {
+  color: white;
+}
+
+/* Table styling */
+#changelist table thead th {
+  background: #f1f5f9;
+  color: var(--brand-text);
+  font-weight: 600;
+  font-size: 0.75rem;
+  text-transform: uppercase;
+  letter-spacing: 0.025em;
+  padding: 0.75rem 0.75rem;
+  border-bottom: 2px solid var(--brand-border);
+}
+
+#changelist table tbody tr {
+  transition: background-color 0.1s ease;
+}
+
+#changelist table tbody tr:hover {
+  background: #f8fafc;
+}
+
+#changelist table tbody tr.selected {
+  background: #eef2ff;
+}
+
+/* Action button styling */
+.button, input[type=submit], input[type=button], .submit-row input, a.button {
+  background: var(--brand-primary);
+  border: none;
+  border-radius: 0.5rem;
+  padding: 0.5rem 1rem;
+  font-size: 0.8125rem;
+  font-weight: 600;
+  color: white;
+  transition: all 0.15s ease;
+}
+
+.button:hover, input[type=submit]:hover, input[type=button]:hover, a.button:hover {
+  background: var(--brand-primary-dark);
+  opacity: 1;
+}
+
+.button.default, input[type=submit].default, .submit-row input.default {
+  background: var(--brand-primary);
+  font-weight: 700;
+  padding: 0.625rem 1.5rem;
+}
+
+.button.default:hover, input[type=submit].default:hover {
+  background: var(--brand-primary-dark);
+}
+
+/* Danger / Delete button */
+.deletelink {
+  background: var(--brand-danger);
+  border-radius: 0.5rem;
+  padding: 0.5rem 1rem;
+}
+
+.deletelink:hover {
+  background: #dc2626;
+}
+
+/* Pagination */
+.paginator {
+  background: #f8fafc;
+  border-top: 1px solid var(--brand-border);
+  padding: 0.75rem 1rem;
+  font-size: 0.8125rem;
+}
+
+.paginator a {
+  background: var(--brand-surface);
+  border: 1px solid var(--brand-border);
+  border-radius: 0.375rem;
+  padding: 0.375rem 0.625rem;
+  color: var(--brand-text);
+  transition: all 0.15s ease;
+}
+
+.paginator a:hover {
+  background: var(--brand-primary);
+  color: white;
+  border-color: var(--brand-primary);
+}
+
+.paginator .this-page {
+  background: var(--brand-primary);
+  color: white;
+  border-radius: 0.375rem;
+  padding: 0.375rem 0.625rem;
+  font-weight: 600;
+}
+
+/* Form field styling */
+.vTextField,
+.vLargeTextField,
+.vURLField,
+.vEmailField {
+  border-radius: 0.5rem;
+  border: 1px solid var(--brand-border);
+  padding: 0.5rem 0.75rem;
+  font-size: 0.875rem;
+  transition: border-color 0.15s ease, box-shadow 0.15s ease;
+}
+
+.vTextField:focus,
+.vLargeTextField:focus,
+.vURLField:focus,
+.vEmailField:focus {
+  border-color: var(--brand-primary);
+  box-shadow: 0 0 0 3px rgba(59, 130, 246, 0.1);
+  outline: none;
+}
+
+/* Breadcrumbs */
+.breadcrumbs {
+  background: #f8fafc;
+  border-bottom: 1px solid var(--brand-border);
+  color: var(--brand-text-secondary);
+  font-size: 0.8125rem;
+  padding: 0.625rem 2rem;
+}
+
+.breadcrumbs a {
+  color: var(--brand-primary);
+}
+
+/* Filter sidebar */
+#changelist-filter {
+  border-radius: 0.75rem;
+  border: 1px solid var(--brand-border);
+  background: var(--brand-surface);
+  padding: 0;
+  overflow: hidden;
+}
+
+#changelist-filter h2 {
+  background: linear-gradient(135deg, var(--brand-primary), var(--brand-secondary));
+  color: white;
+  font-size: 0.75rem;
+  font-weight: 600;
+  padding: 0.625rem 1rem;
+  text-transform: uppercase;
+  letter-spacing: 0.025em;
+}
+
+#changelist-filter h3 {
+  font-size: 0.75rem;
+  font-weight: 600;
+  color: var(--brand-text);
+  padding: 0.625rem 1rem;
+  margin: 0;
+  border-bottom: 1px solid var(--brand-border);
+}
+
+#changelist-filter ul {
+  padding: 0.5rem 0;
+}
+
+#changelist-filter li {
+  padding: 0.25rem 1rem;
+}
+
+#changelist-filter li a {
+  color: var(--brand-text-secondary);
+  font-size: 0.8125rem;
+}
+
+#changelist-filter li.selected a {
+  color: var(--brand-primary);
+  font-weight: 600;
+}
+
+/* Dashboard specific */
+.dashboard #content {
+  width: 100%;
+}
+
+.dashboard .module table th {
+  width: 100%;
+}
+
+.dashboard .module table td {
+  white-space: nowrap;
+}
+
+/* Recent actions */
+#recent-actions-module {
+  margin-top: 1.5rem;
+}
+
+.actionlist {
+  padding: 0.5rem 0;
+}
+
+.actionlist li {
+  padding: 0.375rem 1rem;
+  font-size: 0.8125rem;
+}
+
+/* Help text */
+.help, p.help, div.help {
+  font-size: 0.75rem;
+  color: var(--brand-text-secondary);
+  margin-top: 0.25rem;
+}
+
+/* Error list */
+.errorlist {
+  color: var(--brand-danger);
+  font-size: 0.8125rem;
+  font-weight: 500;
+}
+
+/* Responsive tweaks */
+@media (max-width: 1024px) {
+  #header {
+    padding: 0.5rem 1rem;
+  }
+}
+
+/* Custom branding for logo area */
+#branding .dax-logo {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+#branding .dax-logo .logo-icon {
+  width: 1.75rem;
+  height: 1.75rem;
+  border-radius: 0.375rem;
+  background: linear-gradient(135deg, var(--brand-primary), var(--brand-secondary));
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: white;
+  font-size: 0.75rem;
+  font-weight: 700;
+}
+
+/* Status indicators in list */
+.field-is_read.true,
+.field-is_published.true,
+.field-featured.true {
+  color: var(--brand-success);
+  font-weight: 600;
+}
+
+.field-is_read.false,
+.field-is_published.false,
+.field-featured.false {
+  color: var(--brand-danger);
+  font-weight: 500;
+}

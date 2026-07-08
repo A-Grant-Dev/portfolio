@@ -1,0 +1,182 @@
+{% extends 'base.html' %}
+{% load static %}
+
+{% block meta_description %}{{ project.short_description }}{% endblock %}
+
+{% block title %}{{ project.title }} — Dax Salvator{% endblock %}
+
+{% block extra_head %}
+<meta property="og:title" content="{{ project.title }} — Case Study">
+<meta property="og:description" content="{{ project.short_description }}">
+{% endblock %}
+
+{% block content %}
+
+<!-- Project Hero -->
+<section class="relative pt-24 pb-16 overflow-hidden">
+  <div class="absolute inset-0 bg-gradient-to-b from-primary/5 via-transparent to-secondary/5 dark:from-primary/10 dark:via-transparent dark:to-secondary/5"></div>
+  <div class="relative max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
+    <!-- Breadcrumb -->
+    <div class="flex items-center gap-2 text-sm text-slate-500 dark:text-slate-500 mb-8">
+      <a href="{% url 'portfolio:project_list' %}" class="hover:text-primary transition-colors">Projects</a>
+      <svg class="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"/></svg>
+      <span class="text-slate-900 dark:text-white">{{ project.title }}</span>
+    </div>
+
+    <!-- Hero Image -->
+    <div class="relative h-64 sm:h-80 md:h-96 rounded-2xl overflow-hidden bg-gradient-to-br from-primary/20 to-secondary/20 dark:from-primary/10 dark:to-secondary/10 mb-8">
+      {% if project.thumbnail %}
+      <img src="{{ project.thumbnail.url }}" alt="{{ project.title }}" class="w-full h-full object-cover">
+      {% else %}
+      <div class="w-full h-full flex items-center justify-center">
+        <svg class="w-24 h-24 text-primary/20 dark:text-primary/10" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+          <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1" d="M2.25 15.75l5.159-5.159a2.25 2.25 0 013.182 0l5.159 5.159m-1.5-1.5l1.409-1.409a2.25 2.25 0 013.182 0l2.909 2.909M3.75 21h16.5A2.25 2.25 0 0022.5 18.75V5.25A2.25 2.25 0 0020.25 3H3.75A2.25 2.25 0 001.5 5.25v13.5A2.25 2.25 0 003.75 21z"/>
+        </svg>
+      </div>
+      {% endif %}
+      <!-- Badges overlay -->
+      <div class="absolute top-4 left-4 flex flex-wrap gap-2">
+        {% if project.featured %}
+        <span class="px-3 py-1 text-xs font-semibold bg-amber-400/90 text-amber-900 rounded-full backdrop-blur-sm">Featured</span>
+        {% endif %}
+        {% if project.ai_assisted %}
+        <span class="px-3 py-1 text-xs font-semibold bg-primary/90 text-white rounded-full backdrop-blur-sm flex items-center gap-1">
+          <svg class="w-3 h-3" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 10V3L4 14h7v7l9-11h-7z"/></svg>
+          AI-Assisted
+        </span>
+        {% endif %}
+      </div>
+    </div>
+
+    <!-- Title & Meta -->
+    <div class="max-w-3xl">
+      <h1 class="text-3xl sm:text-4xl md:text-5xl font-extrabold text-slate-900 dark:text-white">{{ project.title }}</h1>
+      <p class="mt-4 text-lg text-slate-600 dark:text-slate-400 leading-relaxed">{{ project.short_description }}</p>
+
+      <!-- Tech Stack -->
+      {% if project.technologies.all %}
+      <div class="flex flex-wrap gap-2 mt-6">
+        {% for tech in project.technologies.all %}
+        <span class="px-3 py-1.5 text-xs font-medium rounded-lg
+          {% cycle 'bg-primary/10 dark:bg-primary/20 text-primary' 'bg-secondary/10 dark:bg-secondary/20 text-secondary' 'bg-accent/10 dark:bg-accent/20 text-accent' 'bg-slate-100 dark:bg-slate-800 text-slate-600 dark:text-slate-400' %}">
+          {{ tech.name }}
+        </span>
+        {% endfor %}
+      </div>
+      {% endif %}
+
+      <!-- Links -->
+      <div class="flex flex-wrap gap-4 mt-8">
+        {% if project.live_url %}
+        <a href="{{ project.live_url }}" target="_blank" rel="noopener noreferrer"
+           class="inline-flex items-center gap-2 px-6 py-3 bg-primary text-white rounded-xl font-semibold text-sm hover:bg-primary-dark shadow-md hover:shadow-lg hover:shadow-primary/25 transition-all active:scale-[0.97]">
+          <svg class="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14"/></svg>
+          View Live Site
+        </a>
+        {% endif %}
+        {% if project.github_url %}
+        <a href="{{ project.github_url }}" target="_blank" rel="noopener noreferrer"
+           class="inline-flex items-center gap-2 px-6 py-3 bg-slate-100 dark:bg-slate-800 text-slate-900 dark:text-white rounded-xl font-semibold text-sm hover:bg-slate-200 dark:hover:bg-slate-700 transition-all active:scale-[0.97]">
+          <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 24 24"><path d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z"/></svg>
+          View Source
+        </a>
+        {% endif %}
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- STAR Case Study Content -->
+<section class="pb-24">
+  <div class="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8">
+    <!-- Full Content -->
+    {% if project.content %}
+    <div class="prose prose-slate dark:prose-invert max-w-none">
+      {{ project.content|linebreaks }}
+    </div>
+    {% endif %}
+
+    <!-- STAR Sections -->
+    {% if project.challenge or project.solution or project.results %}
+    <div class="mt-16 space-y-12">
+      {% if project.challenge %}
+      <div class="reveal">
+        <div class="flex items-center gap-3 mb-4">
+          <div class="w-10 h-10 rounded-xl bg-red-100 dark:bg-red-900/30 flex items-center justify-center">
+            <svg class="w-5 h-5 text-red-600 dark:text-red-400" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 9v3.75m9-.75a9 9 0 11-18 0 9 9 0 0118 0zm-9 3.75h.008v.008H12v-.008z"/></svg>
+          </div>
+          <h2 class="text-2xl font-bold text-slate-900 dark:text-white">The Challenge</h2>
+        </div>
+        <p class="text-base text-slate-600 dark:text-slate-400 leading-relaxed">{{ project.challenge|linebreaks }}</p>
+      </div>
+      {% endif %}
+
+      {% if project.solution %}
+      <div class="reveal">
+        <div class="flex items-center gap-3 mb-4">
+          <div class="w-10 h-10 rounded-xl bg-blue-100 dark:bg-blue-900/30 flex items-center justify-center">
+            <svg class="w-5 h-5 text-blue-600 dark:text-blue-400" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9.53 16.122a3 3 0 00-5.78 1.128 2.25 2.25 0 01-2.4 2.245 4.5 4.5 0 008.4-2.245c0-.399-.078-.78-.22-1.128zm0 0a15.998 15.998 0 003.388-1.62m-5.043-.025a15.994 15.994 0 011.622-3.395m3.42 3.42a15.995 15.995 0 004.764-4.648l3.876-5.814a1.151 1.151 0 00-1.597-1.597L14.146 6.32a15.996 15.996 0 00-4.649 4.763m3.42 3.42a6.776 6.776 0 00-3.42-3.42"/></svg>
+          </div>
+          <h2 class="text-2xl font-bold text-slate-900 dark:text-white">The Solution</h2>
+        </div>
+        {% if project.ai_assisted %}
+        <div class="mb-6 p-4 rounded-xl bg-primary/5 dark:bg-primary/10 border border-primary/10 dark:border-primary/20">
+          <div class="flex items-start gap-3">
+            <svg class="w-5 h-5 text-primary flex-shrink-0 mt-0.5" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 10V3L4 14h7v7l9-11h-7z"/></svg>
+            <div>
+              <span class="text-sm font-semibold text-primary">AI-Assisted Approach</span>
+              <p class="text-sm text-slate-600 dark:text-slate-400 mt-1">This project leveraged AI agentic workflows to accelerate development — from code generation to testing and documentation.</p>
+            </div>
+          </div>
+        </div>
+        {% endif %}
+        <p class="text-base text-slate-600 dark:text-slate-400 leading-relaxed">{{ project.solution|linebreaks }}</p>
+      </div>
+      {% endif %}
+
+      {% if project.results %}
+      <div class="reveal">
+        <div class="flex items-center gap-3 mb-4">
+          <div class="w-10 h-10 rounded-xl bg-emerald-100 dark:bg-emerald-900/30 flex items-center justify-center">
+            <svg class="w-5 h-5 text-emerald-600 dark:text-emerald-400" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M2.25 18L9 11.25l4.306 4.307a11.95 11.95 0 015.814-5.519l2.74-1.22m0 0l-5.94-2.28m5.94 2.28l-2.28 5.941"/></svg>
+          </div>
+          <h2 class="text-2xl font-bold text-slate-900 dark:text-white">The Results</h2>
+        </div>
+        <p class="text-base text-slate-600 dark:text-slate-400 leading-relaxed">{{ project.results|linebreaks }}</p>
+      </div>
+      {% endif %}
+    </div>
+    {% endif %}
+
+    <!-- Previous / Next Navigation -->
+    <nav class="mt-16 pt-8 border-t border-slate-200 dark:border-slate-800">
+      <div class="flex items-center justify-between">
+        <div>
+          {% if prev_project %}
+          <a href="{% url 'portfolio:project_detail' slug=prev_project.slug %}"
+             class="group flex items-center gap-2 text-sm text-slate-600 dark:text-slate-400 hover:text-primary transition-colors">
+            <svg class="w-4 h-4 group-hover:-translate-x-1 transition-transform" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 19l-7-7 7-7"/></svg>
+            <span class="hidden sm:inline">{{ prev_project.title }}</span>
+            <span class="sm:hidden">Previous</span>
+          </a>
+          {% endif %}
+        </div>
+        <a href="{% url 'portfolio:project_list' %}" class="text-sm text-slate-500 dark:text-slate-500 hover:text-primary transition-colors">
+          All Projects
+        </a>
+        <div>
+          {% if next_project %}
+          <a href="{% url 'portfolio:project_detail' slug=next_project.slug %}"
+             class="group flex items-center gap-2 text-sm text-slate-600 dark:text-slate-400 hover:text-primary transition-colors">
+            <span class="hidden sm:inline">{{ next_project.title }}</span>
+            <span class="sm:hidden">Next</span>
+            <svg class="w-4 h-4 group-hover:translate-x-1 transition-transform" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"/></svg>
+          </a>
+          {% endif %}
+        </div>
+      </div>
+    </nav>
+  </div>
+</section>
+
+{% endblock %}

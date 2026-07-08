@@ -1,7 +1,9 @@
 from django.urls import path
-
-app_name = 'blog'
+from . import views
+from .feeds import BlogFeed
 
 urlpatterns = [
-    # URLs will be added in Phase 8
+    path('', views.blog_list, name='blog_list'),
+    path('feed/', BlogFeed(), name='blog_feed'),
+    path('<slug:slug>/', views.blog_detail, name='blog_detail'),
 ]

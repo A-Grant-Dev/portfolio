@@ -1,31 +1,6 @@
-# Python compilation items
-**/__pycache__/
-*.py[cod]
-*$py.class
-
-# Environments
-.env
-.venv/
-venv/
-ENV/
-env/
-
-# Django-specific database and files
-db.sqlite3
-db.sqlite3-journal
-local_settings.py
-staticfiles/
-media/
-*.log
-
-# Aider cache artifacts
-.aider*
-.aiderignore
-CONVENTIONS.md
 # Python
 *.py[cod]
 *$py.class
-__pycache__/
 *.so
 *.egg
 *.egg-info/
@@ -33,16 +8,18 @@ dist/
 build/
 venv/
 env/
+.venv/
 ENV/
+__pycache__/
 
 # Django
 *.log
 db.sqlite3
 db.sqlite3-journal
-/media
-/staticfiles
-/static
 local_settings.py
+media/
+staticfiles/
+/staticfiles/
 
 # Environment
 .env
@@ -53,10 +30,26 @@ local_settings.py
 *.swp
 *.swo
 *~
+*.swp
 
 # OS
 .DS_Store
 Thumbs.db
 
-# Tailwind
+# Tailwind / npm
 node_modules/
+tailwindcss
+
+# Aider cache artifacts
+.aider*
+.aitorrent
+CONVENTIONS.md
+.aider.conf.yml
+.aiderignore
+.aider.chat.history.md
+.aider.input.history
+.aider.tags.cache.v4/
+
+# Temp files
+temp.png
+*.png
