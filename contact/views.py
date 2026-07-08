@@ -14,7 +14,7 @@ def contact(request):
             submission = form.save()
 
             # Send email notification
-            subject = f"Portfolio Contact: {submission.subject} — {submission.name}"
+            subject = f"Portfolio Contact: {submission.get_subject_display()} — {submission.name}"
             message = (
                 f"New contact form submission:\n\n"
                 f"Name: {submission.name}\n"
